@@ -1,0 +1,1604 @@
+{
+ "format": "lerniversum-module",
+ "schemaVersion": 1,
+ "id": "einmaleins-schatz",
+ "version": "1.0.0",
+ "title": "Der kleine Einmaleins-Schatz",
+ "subtitle": "Sammle Goldmünzen mit dem kleinen Einmaleins.",
+ "description": "Ein kleines Referenzmodul: die 2er-, 5er- und 10er-Reihe sowie die 3er- und 4er-Reihe mit Rechentricks.",
+ "subject": "Mathematik",
+ "language": "de",
+ "audience": {
+  "ageMin": 7,
+  "ageMax": 9,
+  "grades": [
+   2,
+   3
+  ]
+ },
+ "estimatedMinutes": 60,
+ "theme": {
+  "color": "#B5651D",
+  "illustration": "treasure"
+ },
+ "companionIntro": "Ole hat eine Schatzkarte gefunden. Jede richtige Rechnung bringt euch dem Schatz näher!",
+ "entities": [
+  {
+   "id": "m2x1",
+   "kind": "zweier",
+   "name": "2 · 1",
+   "attributes": {
+    "ergebnis": "2",
+    "ergebnisZahl": 2,
+    "reihe": "2er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m2x2"
+    ],
+    "tipp": "Zähle in 2er-Schritten: 2 …",
+    "aufgabeText": "1-mal die 2"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m2x2",
+   "kind": "zweier",
+   "name": "2 · 2",
+   "attributes": {
+    "ergebnis": "4",
+    "ergebnisZahl": 4,
+    "reihe": "2er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m2x1",
+     "m2x3"
+    ],
+    "tipp": "Zähle in 2er-Schritten: 2, 4 …",
+    "aufgabeText": "2-mal die 2"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m2x3",
+   "kind": "zweier",
+   "name": "2 · 3",
+   "attributes": {
+    "ergebnis": "6",
+    "ergebnisZahl": 6,
+    "reihe": "2er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m2x2",
+     "m2x4"
+    ],
+    "tipp": "Zähle in 2er-Schritten: 2, 4, 6 …",
+    "aufgabeText": "3-mal die 2"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m2x4",
+   "kind": "zweier",
+   "name": "2 · 4",
+   "attributes": {
+    "ergebnis": "8",
+    "ergebnisZahl": 8,
+    "reihe": "2er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m2x3",
+     "m2x5"
+    ],
+    "tipp": "Zähle in 2er-Schritten: 2, 4, 6 …",
+    "aufgabeText": "4-mal die 2"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m2x5",
+   "kind": "zweier",
+   "name": "2 · 5",
+   "attributes": {
+    "ergebnis": "10",
+    "ergebnisZahl": 10,
+    "reihe": "2er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m2x4",
+     "m2x6"
+    ],
+    "tipp": "Zähle in 2er-Schritten: 2, 4, 6 …",
+    "aufgabeText": "5-mal die 2"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m2x6",
+   "kind": "zweier",
+   "name": "2 · 6",
+   "attributes": {
+    "ergebnis": "12",
+    "ergebnisZahl": 12,
+    "reihe": "2er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m2x5",
+     "m2x7"
+    ],
+    "tipp": "Zähle in 2er-Schritten: 2, 4, 6 …",
+    "aufgabeText": "6-mal die 2"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m2x7",
+   "kind": "zweier",
+   "name": "2 · 7",
+   "attributes": {
+    "ergebnis": "14",
+    "ergebnisZahl": 14,
+    "reihe": "2er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m2x6",
+     "m2x8"
+    ],
+    "tipp": "Zähle in 2er-Schritten: 2, 4, 6 …",
+    "aufgabeText": "7-mal die 2"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m2x8",
+   "kind": "zweier",
+   "name": "2 · 8",
+   "attributes": {
+    "ergebnis": "16",
+    "ergebnisZahl": 16,
+    "reihe": "2er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m2x7",
+     "m2x9"
+    ],
+    "tipp": "Zähle in 2er-Schritten: 2, 4, 6 …",
+    "aufgabeText": "8-mal die 2"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m2x9",
+   "kind": "zweier",
+   "name": "2 · 9",
+   "attributes": {
+    "ergebnis": "18",
+    "ergebnisZahl": 18,
+    "reihe": "2er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m2x8",
+     "m2x10"
+    ],
+    "tipp": "Zähle in 2er-Schritten: 2, 4, 6 …",
+    "aufgabeText": "9-mal die 2"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m2x10",
+   "kind": "zweier",
+   "name": "2 · 10",
+   "attributes": {
+    "ergebnis": "20",
+    "ergebnisZahl": 20,
+    "reihe": "2er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m2x9"
+    ],
+    "tipp": "Zähle in 2er-Schritten: 2, 4, 6 …",
+    "aufgabeText": "10-mal die 2"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m5x1",
+   "kind": "fuenfer",
+   "name": "5 · 1",
+   "attributes": {
+    "ergebnis": "5",
+    "ergebnisZahl": 5,
+    "reihe": "5er-Reihe",
+    "gerade": "ungerade",
+    "neighbors": [
+     "m5x2"
+    ],
+    "tipp": "Zähle in 5er-Schritten: 5 …",
+    "aufgabeText": "1-mal die 5"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m5x2",
+   "kind": "fuenfer",
+   "name": "5 · 2",
+   "attributes": {
+    "ergebnis": "10",
+    "ergebnisZahl": 10,
+    "reihe": "5er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m5x1",
+     "m5x3"
+    ],
+    "tipp": "Zähle in 5er-Schritten: 5, 10 …",
+    "aufgabeText": "2-mal die 5"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m5x3",
+   "kind": "fuenfer",
+   "name": "5 · 3",
+   "attributes": {
+    "ergebnis": "15",
+    "ergebnisZahl": 15,
+    "reihe": "5er-Reihe",
+    "gerade": "ungerade",
+    "neighbors": [
+     "m5x2",
+     "m5x4"
+    ],
+    "tipp": "Zähle in 5er-Schritten: 5, 10, 15 …",
+    "aufgabeText": "3-mal die 5"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m5x4",
+   "kind": "fuenfer",
+   "name": "5 · 4",
+   "attributes": {
+    "ergebnis": "20",
+    "ergebnisZahl": 20,
+    "reihe": "5er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m5x3",
+     "m5x5"
+    ],
+    "tipp": "Zähle in 5er-Schritten: 5, 10, 15 …",
+    "aufgabeText": "4-mal die 5"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m5x5",
+   "kind": "fuenfer",
+   "name": "5 · 5",
+   "attributes": {
+    "ergebnis": "25",
+    "ergebnisZahl": 25,
+    "reihe": "5er-Reihe",
+    "gerade": "ungerade",
+    "neighbors": [
+     "m5x4",
+     "m5x6"
+    ],
+    "tipp": "Zähle in 5er-Schritten: 5, 10, 15 …",
+    "aufgabeText": "5-mal die 5"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m5x6",
+   "kind": "fuenfer",
+   "name": "5 · 6",
+   "attributes": {
+    "ergebnis": "30",
+    "ergebnisZahl": 30,
+    "reihe": "5er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m5x5",
+     "m5x7"
+    ],
+    "tipp": "Zähle in 5er-Schritten: 5, 10, 15 …",
+    "aufgabeText": "6-mal die 5"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m5x7",
+   "kind": "fuenfer",
+   "name": "5 · 7",
+   "attributes": {
+    "ergebnis": "35",
+    "ergebnisZahl": 35,
+    "reihe": "5er-Reihe",
+    "gerade": "ungerade",
+    "neighbors": [
+     "m5x6",
+     "m5x8"
+    ],
+    "tipp": "Zähle in 5er-Schritten: 5, 10, 15 …",
+    "aufgabeText": "7-mal die 5"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m5x8",
+   "kind": "fuenfer",
+   "name": "5 · 8",
+   "attributes": {
+    "ergebnis": "40",
+    "ergebnisZahl": 40,
+    "reihe": "5er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m5x7",
+     "m5x9"
+    ],
+    "tipp": "Zähle in 5er-Schritten: 5, 10, 15 …",
+    "aufgabeText": "8-mal die 5"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m5x9",
+   "kind": "fuenfer",
+   "name": "5 · 9",
+   "attributes": {
+    "ergebnis": "45",
+    "ergebnisZahl": 45,
+    "reihe": "5er-Reihe",
+    "gerade": "ungerade",
+    "neighbors": [
+     "m5x8",
+     "m5x10"
+    ],
+    "tipp": "Zähle in 5er-Schritten: 5, 10, 15 …",
+    "aufgabeText": "9-mal die 5"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m5x10",
+   "kind": "fuenfer",
+   "name": "5 · 10",
+   "attributes": {
+    "ergebnis": "50",
+    "ergebnisZahl": 50,
+    "reihe": "5er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m5x9"
+    ],
+    "tipp": "Zähle in 5er-Schritten: 5, 10, 15 …",
+    "aufgabeText": "10-mal die 5"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m10x1",
+   "kind": "zehner",
+   "name": "10 · 1",
+   "attributes": {
+    "ergebnis": "10",
+    "ergebnisZahl": 10,
+    "reihe": "10er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m10x2"
+    ],
+    "tipp": "Zähle in 10er-Schritten: 10 …",
+    "aufgabeText": "1-mal die 10"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m10x2",
+   "kind": "zehner",
+   "name": "10 · 2",
+   "attributes": {
+    "ergebnis": "20",
+    "ergebnisZahl": 20,
+    "reihe": "10er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m10x1",
+     "m10x3"
+    ],
+    "tipp": "Zähle in 10er-Schritten: 10, 20 …",
+    "aufgabeText": "2-mal die 10"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m10x3",
+   "kind": "zehner",
+   "name": "10 · 3",
+   "attributes": {
+    "ergebnis": "30",
+    "ergebnisZahl": 30,
+    "reihe": "10er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m10x2",
+     "m10x4"
+    ],
+    "tipp": "Zähle in 10er-Schritten: 10, 20, 30 …",
+    "aufgabeText": "3-mal die 10"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m10x4",
+   "kind": "zehner",
+   "name": "10 · 4",
+   "attributes": {
+    "ergebnis": "40",
+    "ergebnisZahl": 40,
+    "reihe": "10er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m10x3",
+     "m10x5"
+    ],
+    "tipp": "Zähle in 10er-Schritten: 10, 20, 30 …",
+    "aufgabeText": "4-mal die 10"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m10x5",
+   "kind": "zehner",
+   "name": "10 · 5",
+   "attributes": {
+    "ergebnis": "50",
+    "ergebnisZahl": 50,
+    "reihe": "10er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m10x4",
+     "m10x6"
+    ],
+    "tipp": "Zähle in 10er-Schritten: 10, 20, 30 …",
+    "aufgabeText": "5-mal die 10"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m10x6",
+   "kind": "zehner",
+   "name": "10 · 6",
+   "attributes": {
+    "ergebnis": "60",
+    "ergebnisZahl": 60,
+    "reihe": "10er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m10x5",
+     "m10x7"
+    ],
+    "tipp": "Zähle in 10er-Schritten: 10, 20, 30 …",
+    "aufgabeText": "6-mal die 10"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m10x7",
+   "kind": "zehner",
+   "name": "10 · 7",
+   "attributes": {
+    "ergebnis": "70",
+    "ergebnisZahl": 70,
+    "reihe": "10er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m10x6",
+     "m10x8"
+    ],
+    "tipp": "Zähle in 10er-Schritten: 10, 20, 30 …",
+    "aufgabeText": "7-mal die 10"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m10x8",
+   "kind": "zehner",
+   "name": "10 · 8",
+   "attributes": {
+    "ergebnis": "80",
+    "ergebnisZahl": 80,
+    "reihe": "10er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m10x7",
+     "m10x9"
+    ],
+    "tipp": "Zähle in 10er-Schritten: 10, 20, 30 …",
+    "aufgabeText": "8-mal die 10"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m10x9",
+   "kind": "zehner",
+   "name": "10 · 9",
+   "attributes": {
+    "ergebnis": "90",
+    "ergebnisZahl": 90,
+    "reihe": "10er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m10x8",
+     "m10x10"
+    ],
+    "tipp": "Zähle in 10er-Schritten: 10, 20, 30 …",
+    "aufgabeText": "9-mal die 10"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m10x10",
+   "kind": "zehner",
+   "name": "10 · 10",
+   "attributes": {
+    "ergebnis": "100",
+    "ergebnisZahl": 100,
+    "reihe": "10er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m10x9"
+    ],
+    "tipp": "Zähle in 10er-Schritten: 10, 20, 30 …",
+    "aufgabeText": "10-mal die 10"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m3x1",
+   "kind": "dreier",
+   "name": "3 · 1",
+   "attributes": {
+    "ergebnis": "3",
+    "ergebnisZahl": 3,
+    "reihe": "3er-Reihe",
+    "gerade": "ungerade",
+    "neighbors": [
+     "m3x2"
+    ],
+    "tipp": "Zähle in 3er-Schritten: 3 …",
+    "aufgabeText": "1-mal die 3"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m3x2",
+   "kind": "dreier",
+   "name": "3 · 2",
+   "attributes": {
+    "ergebnis": "6",
+    "ergebnisZahl": 6,
+    "reihe": "3er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m3x1",
+     "m3x3"
+    ],
+    "tipp": "Zähle in 3er-Schritten: 3, 6 …",
+    "aufgabeText": "2-mal die 3"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m3x3",
+   "kind": "dreier",
+   "name": "3 · 3",
+   "attributes": {
+    "ergebnis": "9",
+    "ergebnisZahl": 9,
+    "reihe": "3er-Reihe",
+    "gerade": "ungerade",
+    "neighbors": [
+     "m3x2",
+     "m3x4"
+    ],
+    "tipp": "Zähle in 3er-Schritten: 3, 6, 9 …",
+    "aufgabeText": "3-mal die 3"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m3x4",
+   "kind": "dreier",
+   "name": "3 · 4",
+   "attributes": {
+    "ergebnis": "12",
+    "ergebnisZahl": 12,
+    "reihe": "3er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m3x3",
+     "m3x5"
+    ],
+    "tipp": "Zähle in 3er-Schritten: 3, 6, 9 …",
+    "aufgabeText": "4-mal die 3"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m3x5",
+   "kind": "dreier",
+   "name": "3 · 5",
+   "attributes": {
+    "ergebnis": "15",
+    "ergebnisZahl": 15,
+    "reihe": "3er-Reihe",
+    "gerade": "ungerade",
+    "neighbors": [
+     "m3x4",
+     "m3x6"
+    ],
+    "tipp": "Zähle in 3er-Schritten: 3, 6, 9 …",
+    "aufgabeText": "5-mal die 3"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m3x6",
+   "kind": "dreier",
+   "name": "3 · 6",
+   "attributes": {
+    "ergebnis": "18",
+    "ergebnisZahl": 18,
+    "reihe": "3er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m3x5",
+     "m3x7"
+    ],
+    "tipp": "Zähle in 3er-Schritten: 3, 6, 9 …",
+    "aufgabeText": "6-mal die 3"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m3x7",
+   "kind": "dreier",
+   "name": "3 · 7",
+   "attributes": {
+    "ergebnis": "21",
+    "ergebnisZahl": 21,
+    "reihe": "3er-Reihe",
+    "gerade": "ungerade",
+    "neighbors": [
+     "m3x6",
+     "m3x8"
+    ],
+    "tipp": "Zähle in 3er-Schritten: 3, 6, 9 …",
+    "aufgabeText": "7-mal die 3"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m3x8",
+   "kind": "dreier",
+   "name": "3 · 8",
+   "attributes": {
+    "ergebnis": "24",
+    "ergebnisZahl": 24,
+    "reihe": "3er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m3x7",
+     "m3x9"
+    ],
+    "tipp": "Zähle in 3er-Schritten: 3, 6, 9 …",
+    "aufgabeText": "8-mal die 3"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m3x9",
+   "kind": "dreier",
+   "name": "3 · 9",
+   "attributes": {
+    "ergebnis": "27",
+    "ergebnisZahl": 27,
+    "reihe": "3er-Reihe",
+    "gerade": "ungerade",
+    "neighbors": [
+     "m3x8",
+     "m3x10"
+    ],
+    "tipp": "Zähle in 3er-Schritten: 3, 6, 9 …",
+    "aufgabeText": "9-mal die 3"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m3x10",
+   "kind": "dreier",
+   "name": "3 · 10",
+   "attributes": {
+    "ergebnis": "30",
+    "ergebnisZahl": 30,
+    "reihe": "3er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m3x9"
+    ],
+    "tipp": "Zähle in 3er-Schritten: 3, 6, 9 …",
+    "aufgabeText": "10-mal die 3"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m4x1",
+   "kind": "vierer",
+   "name": "4 · 1",
+   "attributes": {
+    "ergebnis": "4",
+    "ergebnisZahl": 4,
+    "reihe": "4er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m4x2"
+    ],
+    "tipp": "Zähle in 4er-Schritten: 4 …",
+    "aufgabeText": "1-mal die 4"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m4x2",
+   "kind": "vierer",
+   "name": "4 · 2",
+   "attributes": {
+    "ergebnis": "8",
+    "ergebnisZahl": 8,
+    "reihe": "4er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m4x1",
+     "m4x3"
+    ],
+    "tipp": "Zähle in 4er-Schritten: 4, 8 …",
+    "aufgabeText": "2-mal die 4"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m4x3",
+   "kind": "vierer",
+   "name": "4 · 3",
+   "attributes": {
+    "ergebnis": "12",
+    "ergebnisZahl": 12,
+    "reihe": "4er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m4x2",
+     "m4x4"
+    ],
+    "tipp": "Zähle in 4er-Schritten: 4, 8, 12 …",
+    "aufgabeText": "3-mal die 4"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m4x4",
+   "kind": "vierer",
+   "name": "4 · 4",
+   "attributes": {
+    "ergebnis": "16",
+    "ergebnisZahl": 16,
+    "reihe": "4er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m4x3",
+     "m4x5"
+    ],
+    "tipp": "Zähle in 4er-Schritten: 4, 8, 12 …",
+    "aufgabeText": "4-mal die 4"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m4x5",
+   "kind": "vierer",
+   "name": "4 · 5",
+   "attributes": {
+    "ergebnis": "20",
+    "ergebnisZahl": 20,
+    "reihe": "4er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m4x4",
+     "m4x6"
+    ],
+    "tipp": "Zähle in 4er-Schritten: 4, 8, 12 …",
+    "aufgabeText": "5-mal die 4"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m4x6",
+   "kind": "vierer",
+   "name": "4 · 6",
+   "attributes": {
+    "ergebnis": "24",
+    "ergebnisZahl": 24,
+    "reihe": "4er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m4x5",
+     "m4x7"
+    ],
+    "tipp": "Zähle in 4er-Schritten: 4, 8, 12 …",
+    "aufgabeText": "6-mal die 4"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m4x7",
+   "kind": "vierer",
+   "name": "4 · 7",
+   "attributes": {
+    "ergebnis": "28",
+    "ergebnisZahl": 28,
+    "reihe": "4er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m4x6",
+     "m4x8"
+    ],
+    "tipp": "Zähle in 4er-Schritten: 4, 8, 12 …",
+    "aufgabeText": "7-mal die 4"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m4x8",
+   "kind": "vierer",
+   "name": "4 · 8",
+   "attributes": {
+    "ergebnis": "32",
+    "ergebnisZahl": 32,
+    "reihe": "4er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m4x7",
+     "m4x9"
+    ],
+    "tipp": "Zähle in 4er-Schritten: 4, 8, 12 …",
+    "aufgabeText": "8-mal die 4"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m4x9",
+   "kind": "vierer",
+   "name": "4 · 9",
+   "attributes": {
+    "ergebnis": "36",
+    "ergebnisZahl": 36,
+    "reihe": "4er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m4x8",
+     "m4x10"
+    ],
+    "tipp": "Zähle in 4er-Schritten: 4, 8, 12 …",
+    "aufgabeText": "9-mal die 4"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "m4x10",
+   "kind": "vierer",
+   "name": "4 · 10",
+   "attributes": {
+    "ergebnis": "40",
+    "ergebnisZahl": 40,
+    "reihe": "4er-Reihe",
+    "gerade": "gerade",
+    "neighbors": [
+     "m4x9"
+    ],
+    "tipp": "Zähle in 4er-Schritten: 4, 8, 12 …",
+    "aufgabeText": "10-mal die 4"
+   },
+   "illustration": "coin",
+   "facts": []
+  },
+  {
+   "id": "t10",
+   "kind": "trick",
+   "name": "10er-Reihe",
+   "attributes": {},
+   "illustration": "key",
+   "facts": [
+    {
+     "text": "Bei der 10er-Reihe hängst du einfach eine Null an: 10 · 7 = 70.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kind": "trick",
+   "name": "5er-Reihe",
+   "attributes": {},
+   "illustration": "key",
+   "facts": [
+    {
+     "text": "Die 5er-Reihe ist immer die Hälfte der 10er-Reihe: 5 · 6 ist die Hälfte von 60, also 30.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kind": "trick",
+   "name": "2er-Reihe",
+   "attributes": {},
+   "illustration": "key",
+   "facts": [
+    {
+     "text": "Mal 2 heißt verdoppeln: 2 · 8 = 8 + 8 = 16.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kind": "trick",
+   "name": "4er-Reihe",
+   "attributes": {},
+   "illustration": "key",
+   "facts": [
+    {
+     "text": "Mal 4 heißt zweimal verdoppeln: 4 · 6 → 12 → 24.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kind": "trick",
+   "name": "3er-Reihe",
+   "attributes": {},
+   "illustration": "key",
+   "facts": [
+    {
+     "text": "Mal 3 ist das Doppelte plus noch einmal: 3 · 7 = 14 + 7 = 21.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "ttausch",
+   "kind": "trick",
+   "name": "Tauschaufgabe",
+   "attributes": {},
+   "illustration": "key",
+   "facts": [
+    {
+     "text": "Du darfst die Zahlen tauschen: 3 · 8 hat dasselbe Ergebnis wie 8 · 3.",
+     "optional": false
+    }
+   ]
+  }
+ ],
+ "objectiveGroups": [
+  {
+   "id": "einmaleins",
+   "label": "Einmaleins-Aufgaben",
+   "masteryVerb": "sicher gelöst"
+  },
+  {
+   "id": "zahlen",
+   "label": "Gerade und ungerade Zahlen",
+   "masteryVerb": "sicher erkannt"
+  },
+  {
+   "id": "ordnen",
+   "label": "Ergebnisse ordnen",
+   "masteryVerb": "sicher gelöst"
+  }
+ ],
+ "objectiveTemplates": [
+  {
+   "id": "ergebnis",
+   "group": "einmaleins",
+   "label": "{name} = {attr.ergebnis} wissen",
+   "appliesTo": {
+    "kinds": [
+     "zweier",
+     "fuenfer",
+     "zehner",
+     "dreier",
+     "vierer"
+    ]
+   }
+  },
+  {
+   "id": "gerade",
+   "group": "zahlen",
+   "label": "Erkennen, ob {attr.ergebnis} gerade ist",
+   "appliesTo": {
+    "kinds": [
+     "zweier",
+     "fuenfer",
+     "zehner",
+     "dreier",
+     "vierer"
+    ]
+   },
+   "core": false
+  }
+ ],
+ "objectives": [
+  {
+   "id": "ordnen-ergebnisse",
+   "group": "ordnen",
+   "label": "Einmaleins-Ergebnisse der Größe nach ordnen"
+  }
+ ],
+ "taskTemplates": [
+  {
+   "id": "auswahl-1",
+   "objective": "ergebnis",
+   "kind": "choice",
+   "pool": {
+    "kinds": [
+     "zweier",
+     "fuenfer",
+     "zehner"
+    ]
+   },
+   "answer": {
+    "type": "field",
+    "field": "ergebnis"
+   },
+   "prompt": "Wie viel ist {name}?",
+   "explanation": "{name} = {attr.ergebnis}",
+   "hints": [
+    "{attr.tipp}"
+   ],
+   "story": "Die Schatztruhe öffnet sich nur mit der richtigen Zahl."
+  },
+  {
+   "id": "tippen-1",
+   "objective": "ergebnis",
+   "kind": "text",
+   "pool": {
+    "kinds": [
+     "zweier",
+     "fuenfer",
+     "zehner"
+    ]
+   },
+   "answer": {
+    "type": "field",
+    "field": "ergebnis"
+   },
+   "prompt": "Rechne: {name} = ?",
+   "explanation": "{name} = {attr.ergebnis}",
+   "hints": [
+    "{attr.tipp}"
+   ]
+  },
+  {
+   "id": "auswahl-2",
+   "objective": "ergebnis",
+   "kind": "choice",
+   "pool": {
+    "kinds": [
+     "dreier",
+     "vierer"
+    ]
+   },
+   "answer": {
+    "type": "field",
+    "field": "ergebnis"
+   },
+   "prompt": "Wie viel ist {name}?",
+   "explanation": "{name} = {attr.ergebnis}",
+   "hints": [
+    "{attr.tipp}"
+   ],
+   "story": "Die Schatztruhe öffnet sich nur mit der richtigen Zahl."
+  },
+  {
+   "id": "tippen-2",
+   "objective": "ergebnis",
+   "kind": "text",
+   "pool": {
+    "kinds": [
+     "dreier",
+     "vierer"
+    ]
+   },
+   "answer": {
+    "type": "field",
+    "field": "ergebnis"
+   },
+   "prompt": "Rechne: {name} = ?",
+   "explanation": "{name} = {attr.ergebnis}",
+   "hints": [
+    "{attr.tipp}"
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "x-null",
+   "kind": "choice",
+   "objective": "ordnen-ergebnisse",
+   "prompt": "Welche Aufgabe hat das größte Ergebnis?",
+   "options": [
+    "4 · 9",
+    "5 · 6",
+    "3 · 10",
+    "2 · 10"
+   ],
+   "correct": [
+    "4 · 9"
+   ],
+   "explanation": "4 · 9 = 36 ist größer als 30 (5 · 6 und 3 · 10) und 20.",
+   "hints": [
+    "Rechne alle vier Aufgaben aus und vergleiche."
+   ],
+   "illustration": "treasure"
+  }
+ ],
+ "riddles": [
+  {
+   "id": "r-35",
+   "objective": "ergebnis:m5x7",
+   "answer": "m5x7",
+   "pool": {
+    "kinds": [
+     "zweier",
+     "fuenfer",
+     "zehner"
+    ]
+   },
+   "mode": "choice",
+   "clues": [
+    {
+     "text": "Ich gehöre zur 5er-Reihe.",
+     "check": {
+      "op": "eq",
+      "field": "reihe",
+      "value": "5er-Reihe"
+     }
+    },
+    {
+     "text": "Mein Ergebnis ist 35.",
+     "check": {
+      "op": "eq",
+      "field": "ergebnisZahl",
+      "value": 35
+     }
+    }
+   ],
+   "explanation": "5 · 7 = 35"
+  },
+  {
+   "id": "r-24",
+   "objective": "ergebnis:m4x6",
+   "answer": "m4x6",
+   "pool": {
+    "kinds": [
+     "dreier",
+     "vierer"
+    ]
+   },
+   "mode": "choice",
+   "clues": [
+    {
+     "text": "Ich gehöre zur 4er-Reihe.",
+     "check": {
+      "op": "eq",
+      "field": "reihe",
+      "value": "4er-Reihe"
+     }
+    },
+    {
+     "text": "Mein Ergebnis ist 24.",
+     "check": {
+      "op": "eq",
+      "field": "ergebnisZahl",
+      "value": 24
+     }
+    }
+   ],
+   "explanation": "4 · 6 = 24"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "m1",
+   "title": "Die 2er-, 5er- und 10er-Reihe",
+   "description": "Die leichten Reihen zuerst – mit Rechentricks.",
+   "illustration": "coin",
+   "required": true,
+   "unlockAfter": [],
+   "activities": [
+    {
+     "id": "tricks",
+     "title": "Rechentricks",
+     "gameType": "knowledge-cards",
+     "estimatedMinutes": 3,
+     "illustration": "key",
+     "config": {
+      "pool": {
+       "kinds": [
+        "trick"
+       ]
+      }
+     },
+     "rewards": {
+      "items": [
+       "schluessel"
+      ],
+      "badges": [],
+      "certificate": false
+     }
+    },
+    {
+     "id": "quiz-1",
+     "title": "Münzen-Quiz",
+     "gameType": "multiple-choice",
+     "estimatedMinutes": 4,
+     "illustration": "coin",
+     "config": {
+      "templates": [
+       "auswahl-1"
+      ],
+      "rounds": 8
+     },
+     "rewards": {
+      "items": [
+       "muenze"
+      ],
+      "badges": [],
+      "certificate": false
+     }
+    },
+    {
+     "id": "verbinden-1",
+     "title": "Aufgabe und Ergebnis",
+     "gameType": "matching",
+     "estimatedMinutes": 4,
+     "illustration": "gem",
+     "config": {
+      "pool": {
+       "kinds": [
+        "zweier",
+        "fuenfer",
+        "zehner"
+       ]
+      },
+      "rightField": "ergebnis",
+      "objective": "ergebnis",
+      "count": 5,
+      "prompt": "Verbinde jede Aufgabe mit ihrem Ergebnis."
+     },
+     "rewards": {
+      "items": [
+       "edelstein"
+      ],
+      "badges": [],
+      "certificate": false
+     }
+    },
+    {
+     "id": "memory-1",
+     "title": "Einmaleins-Memory",
+     "gameType": "memory",
+     "estimatedMinutes": 4,
+     "illustration": "treasure",
+     "config": {
+      "pool": {
+       "kinds": [
+        "zweier",
+        "fuenfer",
+        "zehner"
+       ]
+      },
+      "faceA": {
+       "type": "field",
+       "field": "name"
+      },
+      "faceB": {
+       "type": "field",
+       "field": "ergebnis"
+      },
+      "objective": "ergebnis",
+      "pairs": 6
+     },
+     "rewards": {
+      "items": [],
+      "badges": [],
+      "certificate": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "Die 3er- und 4er-Reihe",
+   "description": "Jetzt wird es kniffliger – aber du hast ja die Tricks!",
+   "illustration": "gem",
+   "required": true,
+   "unlockAfter": [
+    "m1"
+   ],
+   "activities": [
+    {
+     "id": "quiz-2",
+     "title": "Edelstein-Quiz",
+     "gameType": "multiple-choice",
+     "estimatedMinutes": 4,
+     "illustration": "gem",
+     "config": {
+      "templates": [
+       "auswahl-2"
+      ],
+      "tasks": [
+       "x-null"
+      ],
+      "rounds": 8
+     },
+     "rewards": {
+      "items": [
+       "krone-gold"
+      ],
+      "badges": [],
+      "certificate": false
+     }
+    },
+    {
+     "id": "tippen-2",
+     "title": "Rechnen und eintippen",
+     "gameType": "text-input",
+     "estimatedMinutes": 4,
+     "illustration": "calculator",
+     "config": {
+      "templates": [
+       "tippen-2"
+      ],
+      "rounds": 6
+     },
+     "rewards": {
+      "items": [
+       "rechner"
+      ],
+      "badges": [],
+      "certificate": false
+     }
+    },
+    {
+     "id": "ordnen-2",
+     "title": "Von klein nach groß",
+     "gameType": "ordering",
+     "estimatedMinutes": 3,
+     "illustration": "star",
+     "config": {
+      "pool": {
+       "kinds": [
+        "dreier",
+        "vierer"
+       ]
+      },
+      "sortField": "ergebnisZahl",
+      "labelField": "name",
+      "minGap": 1,
+      "direction": "asc",
+      "count": 5,
+      "prompt": "Ordne die Aufgaben nach ihrem Ergebnis.",
+      "startLabel": "klein",
+      "endLabel": "groß",
+      "objective": "ordnen-ergebnisse"
+     },
+     "rewards": {
+      "items": [],
+      "badges": [],
+      "certificate": false
+     }
+    },
+    {
+     "id": "sortieren-2",
+     "title": "Gerade oder ungerade?",
+     "gameType": "categorize",
+     "estimatedMinutes": 3,
+     "illustration": "coin",
+     "config": {
+      "pool": {
+       "kinds": [
+        "dreier",
+        "vierer"
+       ]
+      },
+      "field": "gerade",
+      "categories": [
+       {
+        "value": "gerade",
+        "label": "Ergebnis gerade"
+       },
+       {
+        "value": "ungerade",
+        "label": "Ergebnis ungerade"
+       }
+      ],
+      "prompt": "Ist das Ergebnis gerade oder ungerade?",
+      "objective": "gerade",
+      "count": 8
+     },
+     "rewards": {
+      "items": [],
+      "badges": [],
+      "certificate": false
+     }
+    },
+    {
+     "id": "schatzsuche",
+     "title": "Die Schatzsuche",
+     "gameType": "mission",
+     "estimatedMinutes": 6,
+     "illustration": "treasure",
+     "config": {
+      "theme": "treasure",
+      "intro": "Auf der Schatzkarte sind fünf Rätsel versteckt. Löse sie, dann öffnet sich die Truhe!",
+      "outro": "Die Truhe ist offen – der Einmaleins-Schatz gehört dir!",
+      "steps": [
+       {
+        "riddle": "r-24"
+       },
+       {
+        "template": "auswahl-2",
+        "entity": "m3x7"
+       },
+       {
+        "template": "tippen-2",
+        "entity": "m4x8"
+       }
+      ],
+      "adaptive": {
+       "templates": [
+        "auswahl-1",
+        "auswahl-2"
+       ],
+       "count": 2
+      }
+     },
+     "rewards": {
+      "items": [
+       "schatztruhe"
+      ],
+      "badges": [
+       "schatzmeister"
+      ],
+      "certificate": false
+     }
+    }
+   ]
+  }
+ ],
+ "rewards": {
+  "items": [
+   {
+    "id": "schluessel",
+    "name": "Schatzschlüssel",
+    "illustration": "key",
+    "description": "Mit den Rechentricks gefunden."
+   },
+   {
+    "id": "muenze",
+    "name": "Goldmünze",
+    "illustration": "coin",
+    "description": "Für das Münzen-Quiz."
+   },
+   {
+    "id": "edelstein",
+    "name": "Edelstein",
+    "illustration": "gem",
+    "description": "Für richtig verbundene Aufgaben."
+   },
+   {
+    "id": "krone-gold",
+    "name": "Goldkrone",
+    "illustration": "crown",
+    "description": "Für die 3er- und 4er-Reihe."
+   },
+   {
+    "id": "rechner",
+    "name": "Rechenschieber",
+    "illustration": "calculator",
+    "description": "Für eingetippte Ergebnisse."
+   },
+   {
+    "id": "schatztruhe",
+    "name": "Schatztruhe",
+    "illustration": "treasure",
+    "description": "Der Einmaleins-Schatz!"
+   }
+  ],
+  "badges": [
+   {
+    "id": "schatzmeister",
+    "name": "Schatzmeister",
+    "illustration": "treasure",
+    "description": "Die Schatzsuche geschafft."
+   }
+  ],
+  "stampKinds": []
+ },
+ "sources": [
+  {
+   "id": "lehrplan",
+   "title": "LehrplanPLUS Grundschule – Mathematik",
+   "publisher": "Staatsinstitut für Schulqualität und Bildungsforschung München",
+   "url": "https://www.lehrplanplus.bayern.de/"
+  }
+ ],
+ "license": {
+  "content": "CC BY 4.0 – LERNIVERSUM",
+  "author": "LERNIVERSUM-Projekt"
+ }
+}

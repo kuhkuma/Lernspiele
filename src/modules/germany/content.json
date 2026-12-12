@@ -1,0 +1,4459 @@
+{
+ "format": "lerniversum-module",
+ "schemaVersion": 1,
+ "id": "deutschland",
+ "version": "1.0.0",
+ "title": "Die große Deutschlandreise",
+ "subtitle": "Mit dem Entdeckerzug durch Deutschland und seine Nachbarländer.",
+ "description": "Lerne die 16 Bundesländer, ihre Landeshauptstädte und die neun Nachbarländer Deutschlands mit ihren Hauptstädten und Flaggen kennen.",
+ "subject": "Heimat- und Sachunterricht / Erdkunde",
+ "language": "de",
+ "audience": {
+  "ageMin": 8,
+  "ageMax": 12,
+  "grades": [
+   3,
+   4,
+   5
+  ]
+ },
+ "estimatedMinutes": 240,
+ "theme": {
+  "color": "#1F5E5B",
+  "illustration": "train"
+ },
+ "companionIntro": "Hallo! Ich bin Ole, der Igel-Schaffner. Komm mit auf die große Deutschlandreise!",
+ "entities": [
+  {
+   "id": "DE-BW",
+   "kind": "bundesland",
+   "name": "Baden-Württemberg",
+   "attributes": {
+    "capital": "Stuttgart",
+    "capitalLat": 48.776,
+    "von": "von Baden-Württemberg",
+    "neighbors": [
+     "DE-BY",
+     "DE-HE",
+     "DE-RP"
+    ],
+    "borderCountries": [
+     "FR",
+     "CH"
+    ],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Mannheim",
+     "Karlsruhe",
+     "Freiburg im Breisgau"
+    ],
+    "capitalInitial": "S",
+    "capitalLength": 9
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Karlsruhe",
+     "Mannheim"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-BW"
+   },
+   "marker": {
+    "lat": 48.776,
+    "lon": 9.183,
+    "label": "Stuttgart"
+   },
+   "illustration": "car",
+   "locationHint": "Baden-Württemberg liegt ganz im Südwesten, an der Grenze zu Frankreich und der Schweiz.",
+   "facts": [
+    {
+     "text": "Carl Benz baute 1886 in Mannheim das erste Auto mit Benzinmotor.",
+     "optional": false,
+     "source": "dhm"
+    },
+    {
+     "text": "Im Schwarzwald werden Kuckucksuhren gebaut.",
+     "optional": false
+    },
+    {
+     "text": "Am Bodensee grenzt Baden-Württemberg an Österreich und die Schweiz.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-BY",
+   "kind": "bundesland",
+   "name": "Bayern",
+   "attributes": {
+    "capital": "München",
+    "capitalLat": 48.135,
+    "von": "von Bayern",
+    "neighbors": [
+     "DE-BW",
+     "DE-HE",
+     "DE-TH",
+     "DE-SN"
+    ],
+    "borderCountries": [
+     "AT",
+     "CZ"
+    ],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Nürnberg",
+     "Augsburg",
+     "Regensburg"
+    ],
+    "capitalInitial": "M",
+    "capitalLength": 7
+   },
+   "tags": [
+    "groesstes",
+    "zugspitze"
+   ],
+   "confusions": {
+    "capital": [
+     "Nürnberg",
+     "Augsburg"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-BY"
+   },
+   "marker": {
+    "lat": 48.135,
+    "lon": 11.582,
+    "label": "München"
+   },
+   "illustration": "mountain",
+   "locationHint": "Bayern ist das größte Bundesland und liegt im Südosten.",
+   "facts": [
+    {
+     "text": "Bayern ist das flächengrößte Bundesland.",
+     "optional": false,
+     "source": "destatis"
+    },
+    {
+     "text": "Die Zugspitze ist mit 2962 Metern der höchste Berg Deutschlands.",
+     "optional": false,
+     "source": "bkg"
+    },
+    {
+     "text": "König Ludwig II. ließ Schloss Neuschwanstein bauen.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-BE",
+   "kind": "bundesland",
+   "name": "Berlin",
+   "attributes": {
+    "capital": "Berlin",
+    "capitalLat": 52.52,
+    "von": "von Berlin",
+    "neighbors": [
+     "DE-BB"
+    ],
+    "borderCountries": [],
+    "typ": "Stadtstaat",
+    "fluesse": [
+     "Spree",
+     "Havel"
+    ],
+    "capitalInitial": "B",
+    "capitalLength": 6
+   },
+   "tags": [
+    "stadtstaat",
+    "hauptstadt-deutschland"
+   ],
+   "confusions": {
+    "capital": [
+     "Potsdam"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-BE"
+   },
+   "marker": {
+    "lat": 52.52,
+    "lon": 13.405,
+    "label": "Berlin"
+   },
+   "illustration": "gate",
+   "locationHint": "Berlin ist klein und liegt im Osten, mitten in Brandenburg.",
+   "facts": [
+    {
+     "text": "Berlin ist die Hauptstadt Deutschlands und zugleich ein eigenes Bundesland.",
+     "optional": false,
+     "source": "bundesrat"
+    },
+    {
+     "text": "Berlin ist ein Stadtstaat: Stadt und Bundesland zugleich.",
+     "optional": false,
+     "source": "bundesrat"
+    },
+    {
+     "text": "Im Wappen von Berlin ist ein Bär.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-BB",
+   "kind": "bundesland",
+   "name": "Brandenburg",
+   "attributes": {
+    "capital": "Potsdam",
+    "capitalLat": 52.391,
+    "von": "von Brandenburg",
+    "neighbors": [
+     "DE-BE",
+     "DE-MV",
+     "DE-NI",
+     "DE-ST",
+     "DE-SN"
+    ],
+    "borderCountries": [
+     "PL"
+    ],
+    "typ": "Flächenland",
+    "capitalInitial": "P",
+    "capitalLength": 7
+   },
+   "tags": [
+    "umschliesst-berlin"
+   ],
+   "confusions": {
+    "capital": [
+     "Cottbus",
+     "Frankfurt (Oder)"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-BB"
+   },
+   "marker": {
+    "lat": 52.391,
+    "lon": 13.065,
+    "label": "Potsdam"
+   },
+   "illustration": "palace",
+   "locationHint": "Brandenburg liegt im Osten und umschließt Berlin.",
+   "facts": [
+    {
+     "text": "Brandenburg liegt rund um Berlin herum.",
+     "optional": false,
+     "source": "bundesrat"
+    },
+    {
+     "text": "In Potsdam steht das Schloss Sanssouci.",
+     "optional": false
+    },
+    {
+     "text": "In Brandenburg gibt es sehr viele Seen.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-HB",
+   "kind": "bundesland",
+   "name": "Bremen",
+   "attributes": {
+    "capital": "Bremen",
+    "capitalLat": 53.079,
+    "von": "von Bremen",
+    "neighbors": [
+     "DE-NI"
+    ],
+    "borderCountries": [],
+    "typ": "Stadtstaat",
+    "fluesse": [
+     "Weser"
+    ],
+    "capitalInitial": "B",
+    "capitalLength": 6
+   },
+   "tags": [
+    "stadtstaat",
+    "kleinstes",
+    "zwei-staedte"
+   ],
+   "confusions": {
+    "capital": [
+     "Bremerhaven"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-HB"
+   },
+   "marker": {
+    "lat": 53.079,
+    "lon": 8.802,
+    "label": "Bremen"
+   },
+   "illustration": "town-musicians",
+   "locationHint": "Bremen ist sehr klein und liegt im Nordwesten, mitten in Niedersachsen.",
+   "facts": [
+    {
+     "text": "Bremen ist das kleinste Bundesland.",
+     "optional": false,
+     "source": "destatis"
+    },
+    {
+     "text": "Das Bundesland Bremen besteht aus zwei Städten: Bremen und Bremerhaven.",
+     "optional": false,
+     "source": "bundesrat"
+    },
+    {
+     "text": "Die Bremer Stadtmusikanten sind Esel, Hund, Katze und Hahn.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-HH",
+   "kind": "bundesland",
+   "name": "Hamburg",
+   "attributes": {
+    "capital": "Hamburg",
+    "capitalLat": 53.551,
+    "von": "von Hamburg",
+    "neighbors": [
+     "DE-SH",
+     "DE-NI"
+    ],
+    "borderCountries": [],
+    "typ": "Stadtstaat",
+    "fluesse": [
+     "Elbe"
+    ],
+    "capitalInitial": "H",
+    "capitalLength": 7
+   },
+   "tags": [
+    "stadtstaat"
+   ],
+   "confusions": {
+    "capital": [
+     "Kiel"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-HH"
+   },
+   "marker": {
+    "lat": 53.551,
+    "lon": 9.994,
+    "label": "Hamburg"
+   },
+   "illustration": "harbor",
+   "locationHint": "Hamburg ist klein und liegt im Norden, zwischen Schleswig-Holstein und Niedersachsen.",
+   "facts": [
+    {
+     "text": "Hamburg ist ein Stadtstaat an der Elbe.",
+     "optional": false,
+     "source": "bundesrat"
+    },
+    {
+     "text": "Hamburg hat einen der größten Häfen Europas.",
+     "optional": false
+    },
+    {
+     "text": "Die Elbphilharmonie ist ein berühmtes Konzerthaus am Hafen.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-HE",
+   "kind": "bundesland",
+   "name": "Hessen",
+   "attributes": {
+    "capital": "Wiesbaden",
+    "capitalLat": 50.078,
+    "von": "von Hessen",
+    "neighbors": [
+     "DE-NI",
+     "DE-TH",
+     "DE-BY",
+     "DE-BW",
+     "DE-RP",
+     "DE-NW"
+    ],
+    "borderCountries": [],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Frankfurt am Main",
+     "Kassel",
+     "Darmstadt"
+    ],
+    "capitalInitial": "W",
+    "capitalLength": 9
+   },
+   "tags": [
+    "frankfurt"
+   ],
+   "confusions": {
+    "capital": [
+     "Frankfurt am Main",
+     "Kassel"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-HE"
+   },
+   "marker": {
+    "lat": 50.078,
+    "lon": 8.24,
+    "label": "Wiesbaden"
+   },
+   "illustration": "skyscraper",
+   "locationHint": "Hessen liegt ungefähr in der Mitte Deutschlands, etwas weiter im Westen.",
+   "facts": [
+    {
+     "text": "Die Landeshauptstadt von Hessen ist Wiesbaden – nicht Frankfurt am Main.",
+     "optional": false,
+     "source": "bundesrat"
+    },
+    {
+     "text": "In Frankfurt am Main stehen viele Hochhäuser.",
+     "optional": false
+    },
+    {
+     "text": "Die Brüder Grimm wurden in Hanau in Hessen geboren.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-MV",
+   "kind": "bundesland",
+   "name": "Mecklenburg-Vorpommern",
+   "attributes": {
+    "capital": "Schwerin",
+    "capitalLat": 53.636,
+    "von": "von Mecklenburg-Vorpommern",
+    "neighbors": [
+     "DE-SH",
+     "DE-NI",
+     "DE-BB"
+    ],
+    "borderCountries": [
+     "PL"
+    ],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Rostock",
+     "Stralsund"
+    ],
+    "capitalInitial": "S",
+    "capitalLength": 8
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Rostock"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-MV"
+   },
+   "marker": {
+    "lat": 53.636,
+    "lon": 11.401,
+    "label": "Schwerin"
+   },
+   "illustration": "cliffs",
+   "locationHint": "Mecklenburg-Vorpommern liegt im Nordosten an der Ostsee.",
+   "facts": [
+    {
+     "text": "Rügen ist die größte Insel Deutschlands.",
+     "optional": false,
+     "source": "destatis"
+    },
+    {
+     "text": "Die Müritz ist der größte See, der ganz in Deutschland liegt.",
+     "optional": false
+    },
+    {
+     "text": "Das Schweriner Schloss steht auf einer Insel.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-NI",
+   "kind": "bundesland",
+   "name": "Niedersachsen",
+   "attributes": {
+    "capital": "Hannover",
+    "capitalLat": 52.376,
+    "von": "von Niedersachsen",
+    "neighbors": [
+     "DE-SH",
+     "DE-HH",
+     "DE-HB",
+     "DE-MV",
+     "DE-BB",
+     "DE-ST",
+     "DE-TH",
+     "DE-HE",
+     "DE-NW"
+    ],
+    "borderCountries": [
+     "NL"
+    ],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Braunschweig",
+     "Oldenburg",
+     "Wolfsburg"
+    ],
+    "capitalInitial": "H",
+    "capitalLength": 8
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Braunschweig",
+     "Oldenburg"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-NI"
+   },
+   "marker": {
+    "lat": 52.376,
+    "lon": 9.732,
+    "label": "Hannover"
+   },
+   "illustration": "horse",
+   "locationHint": "Niedersachsen ist groß und liegt im Nordwesten an der Nordsee.",
+   "facts": [
+    {
+     "text": "Im Wappen von Niedersachsen ist ein weißes Pferd.",
+     "optional": false
+    },
+    {
+     "text": "Vor der Küste liegen die Ostfriesischen Inseln.",
+     "optional": false
+    },
+    {
+     "text": "In Wolfsburg steht das Stammwerk von Volkswagen.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-NW",
+   "kind": "bundesland",
+   "name": "Nordrhein-Westfalen",
+   "attributes": {
+    "capital": "Düsseldorf",
+    "capitalLat": 51.228,
+    "von": "von Nordrhein-Westfalen",
+    "neighbors": [
+     "DE-NI",
+     "DE-HE",
+     "DE-RP"
+    ],
+    "borderCountries": [
+     "NL",
+     "BE"
+    ],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Köln",
+     "Dortmund",
+     "Essen"
+    ],
+    "capitalInitial": "D",
+    "capitalLength": 10
+   },
+   "tags": [
+    "meiste-einwohner"
+   ],
+   "confusions": {
+    "capital": [
+     "Köln",
+     "Dortmund"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-NW"
+   },
+   "marker": {
+    "lat": 51.228,
+    "lon": 6.774,
+    "label": "Düsseldorf"
+   },
+   "illustration": "cathedral",
+   "locationHint": "Nordrhein-Westfalen liegt im Westen an der Grenze zu den Niederlanden und Belgien.",
+   "facts": [
+    {
+     "text": "In Nordrhein-Westfalen leben die meisten Menschen – rund 18 Millionen.",
+     "optional": false,
+     "source": "destatis"
+    },
+    {
+     "text": "Die Landeshauptstadt ist Düsseldorf – nicht Köln.",
+     "optional": false,
+     "source": "bundesrat"
+    },
+    {
+     "text": "Der Kölner Dom ist eine der größten Kirchen der Welt.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-RP",
+   "kind": "bundesland",
+   "name": "Rheinland-Pfalz",
+   "attributes": {
+    "capital": "Mainz",
+    "capitalLat": 49.993,
+    "von": "von Rheinland-Pfalz",
+    "neighbors": [
+     "DE-NW",
+     "DE-HE",
+     "DE-BW",
+     "DE-SL"
+    ],
+    "borderCountries": [
+     "BE",
+     "LU",
+     "FR"
+    ],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Koblenz",
+     "Trier",
+     "Ludwigshafen am Rhein"
+    ],
+    "capitalInitial": "M",
+    "capitalLength": 5
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Koblenz",
+     "Trier"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-RP"
+   },
+   "marker": {
+    "lat": 49.993,
+    "lon": 8.247,
+    "label": "Mainz"
+   },
+   "illustration": "book",
+   "locationHint": "Rheinland-Pfalz liegt im Westen, südlich von Nordrhein-Westfalen.",
+   "facts": [
+    {
+     "text": "In Mainz erfand Johannes Gutenberg den Buchdruck mit beweglichen Buchstaben.",
+     "optional": false
+    },
+    {
+     "text": "An Rhein und Mosel wachsen viele Weinreben.",
+     "optional": false
+    },
+    {
+     "text": "Am Rhein steht der berühmte Loreley-Felsen.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-SL",
+   "kind": "bundesland",
+   "name": "Saarland",
+   "attributes": {
+    "capital": "Saarbrücken",
+    "capitalLat": 49.24,
+    "von": "vom Saarland",
+    "neighbors": [
+     "DE-RP"
+    ],
+    "borderCountries": [
+     "FR",
+     "LU"
+    ],
+    "typ": "Flächenland",
+    "capitalInitial": "S",
+    "capitalLength": 11
+   },
+   "tags": [
+    "kleinstes-flaechenland"
+   ],
+   "confusions": {
+    "capital": [
+     "Saarlouis"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-SL"
+   },
+   "marker": {
+    "lat": 49.24,
+    "lon": 6.997,
+    "label": "Saarbrücken"
+   },
+   "illustration": "river",
+   "locationHint": "Das Saarland ist klein und liegt ganz im Südwesten an der Grenze zu Frankreich.",
+   "facts": [
+    {
+     "text": "Das Saarland ist das kleinste Flächenland – also das kleinste Bundesland, das kein Stadtstaat ist.",
+     "optional": false,
+     "source": "destatis"
+    },
+    {
+     "text": "Das Saarland grenzt an Frankreich und Luxemburg.",
+     "optional": false
+    },
+    {
+     "text": "Die Saarschleife ist eine große Flussschlinge der Saar.",
+     "optional": true
+    }
+   ],
+   "nameWithArticle": "das Saarland"
+  },
+  {
+   "id": "DE-SN",
+   "kind": "bundesland",
+   "name": "Sachsen",
+   "attributes": {
+    "capital": "Dresden",
+    "capitalLat": 51.05,
+    "von": "von Sachsen",
+    "neighbors": [
+     "DE-BY",
+     "DE-TH",
+     "DE-ST",
+     "DE-BB"
+    ],
+    "borderCountries": [
+     "PL",
+     "CZ"
+    ],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Leipzig",
+     "Chemnitz"
+    ],
+    "fluesse": [
+     "Elbe"
+    ],
+    "capitalInitial": "D",
+    "capitalLength": 7
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Leipzig",
+     "Chemnitz"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-SN"
+   },
+   "marker": {
+    "lat": 51.05,
+    "lon": 13.737,
+    "label": "Dresden"
+   },
+   "illustration": "nutcracker",
+   "locationHint": "Sachsen liegt im Osten an der Grenze zu Polen und Tschechien.",
+   "facts": [
+    {
+     "text": "In Dresden steht die Frauenkirche.",
+     "optional": false
+    },
+    {
+     "text": "Im Erzgebirge werden Nussknacker und Räuchermännchen geschnitzt.",
+     "optional": false
+    },
+    {
+     "text": "Leipzig ist die größte Stadt Sachsens.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-ST",
+   "kind": "bundesland",
+   "name": "Sachsen-Anhalt",
+   "attributes": {
+    "capital": "Magdeburg",
+    "capitalLat": 52.121,
+    "von": "von Sachsen-Anhalt",
+    "neighbors": [
+     "DE-NI",
+     "DE-BB",
+     "DE-SN",
+     "DE-TH"
+    ],
+    "borderCountries": [],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Halle (Saale)",
+     "Dessau-Roßlau"
+    ],
+    "fluesse": [
+     "Elbe"
+    ],
+    "capitalInitial": "M",
+    "capitalLength": 9
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Halle (Saale)"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-ST"
+   },
+   "marker": {
+    "lat": 52.121,
+    "lon": 11.628,
+    "label": "Magdeburg"
+   },
+   "illustration": "sky-disc",
+   "locationHint": "Sachsen-Anhalt liegt im Osten, zwischen Niedersachsen und Brandenburg.",
+   "facts": [
+    {
+     "text": "Die Himmelsscheibe von Nebra wurde in Sachsen-Anhalt gefunden.",
+     "optional": false
+    },
+    {
+     "text": "Der Brocken im Harz ist 1141 Meter hoch.",
+     "optional": false,
+     "source": "bkg"
+    },
+    {
+     "text": "Martin Luther lebte lange in Wittenberg.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-SH",
+   "kind": "bundesland",
+   "name": "Schleswig-Holstein",
+   "attributes": {
+    "capital": "Kiel",
+    "capitalLat": 54.323,
+    "von": "von Schleswig-Holstein",
+    "neighbors": [
+     "DE-HH",
+     "DE-NI",
+     "DE-MV"
+    ],
+    "borderCountries": [
+     "DK"
+    ],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Lübeck",
+     "Flensburg"
+    ],
+    "capitalInitial": "K",
+    "capitalLength": 4
+   },
+   "tags": [
+    "noerdlichstes"
+   ],
+   "confusions": {
+    "capital": [
+     "Lübeck",
+     "Flensburg"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-SH"
+   },
+   "marker": {
+    "lat": 54.323,
+    "lon": 10.123,
+    "label": "Kiel"
+   },
+   "illustration": "lighthouse",
+   "locationHint": "Schleswig-Holstein ist das nördlichste Bundesland, zwischen Nordsee und Ostsee.",
+   "facts": [
+    {
+     "text": "Schleswig-Holstein liegt zwischen Nordsee und Ostsee.",
+     "optional": false
+    },
+    {
+     "text": "Es ist das nördlichste Bundesland und grenzt an Dänemark.",
+     "optional": false
+    },
+    {
+     "text": "Die Insel Helgoland gehört zu Schleswig-Holstein.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DE-TH",
+   "kind": "bundesland",
+   "name": "Thüringen",
+   "attributes": {
+    "capital": "Erfurt",
+    "capitalLat": 50.985,
+    "von": "von Thüringen",
+    "neighbors": [
+     "DE-NI",
+     "DE-ST",
+     "DE-SN",
+     "DE-BY",
+     "DE-HE"
+    ],
+    "borderCountries": [],
+    "typ": "Flächenland",
+    "bekannteStaedte": [
+     "Jena",
+     "Weimar"
+    ],
+    "capitalInitial": "E",
+    "capitalLength": 6
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Weimar",
+     "Jena"
+    ]
+   },
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "DE-TH"
+   },
+   "marker": {
+    "lat": 50.985,
+    "lon": 11.03,
+    "label": "Erfurt"
+   },
+   "illustration": "castle",
+   "locationHint": "Thüringen liegt genau in der Mitte Deutschlands.",
+   "facts": [
+    {
+     "text": "Thüringen wird das „grüne Herz Deutschlands“ genannt.",
+     "optional": false
+    },
+    {
+     "text": "Auf der Wartburg übersetzte Martin Luther das Neue Testament ins Deutsche.",
+     "optional": false
+    },
+    {
+     "text": "Die Thüringer Rostbratwurst ist weit bekannt.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "DK",
+   "kind": "nachbarland",
+   "name": "Dänemark",
+   "attributes": {
+    "capital": "Kopenhagen",
+    "direction": "Norden",
+    "directionAdj": "nördlich",
+    "genitiv": "Dänemarks",
+    "zu": "zu Dänemark",
+    "aus": "aus Dänemark",
+    "grenztFrage": "Grenzt Dänemark an Deutschland?",
+    "neighbors": [
+     "NL",
+     "PL"
+    ],
+    "language": "Dänisch",
+    "bordersGermany": true,
+    "sameDirection": "Dänemark",
+    "borderText": "Ja. Dänemark ist ein Nachbarland Deutschlands.",
+    "capitalInitial": "K",
+    "capitalLength": 10,
+    "flagHint": "Ein weißes Kreuz auf rotem Grund – das Kreuz ist nach links verschoben."
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Aarhus",
+     "Odense"
+    ]
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "DK"
+   },
+   "marker": {
+    "lat": 55.676,
+    "lon": 12.568,
+    "label": "Kopenhagen"
+   },
+   "flag": {
+    "layout": "nordic-cross",
+    "ratio": [
+     37,
+     28
+    ],
+    "field": {
+     "name": "Rot",
+     "hex": "#C8102E"
+    },
+    "cross": {
+     "name": "Weiß",
+     "hex": "#FFFFFF"
+    }
+   },
+   "illustration": "bricks",
+   "locationHint": "Dänemark liegt im Norden, über Schleswig-Holstein.",
+   "facts": [
+    {
+     "text": "Dänemark ist das einzige Nachbarland im Norden.",
+     "optional": false
+    },
+    {
+     "text": "Die LEGO-Steine wurden in Dänemark erfunden.",
+     "optional": false
+    },
+    {
+     "text": "Zu Dänemark gehören sehr viele Inseln.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "PL",
+   "kind": "nachbarland",
+   "name": "Polen",
+   "attributes": {
+    "capital": "Warschau",
+    "direction": "Osten",
+    "directionAdj": "östlich",
+    "genitiv": "Polens",
+    "zu": "zu Polen",
+    "aus": "aus Polen",
+    "grenztFrage": "Grenzt Polen an Deutschland?",
+    "neighbors": [
+     "CZ",
+     "DK"
+    ],
+    "language": "Polnisch",
+    "bordersGermany": true,
+    "sameDirection": "Polen und Tschechien",
+    "borderText": "Ja. Polen ist ein Nachbarland Deutschlands.",
+    "capitalInitial": "W",
+    "capitalLength": 8,
+    "flagHint": "Zwei Streifen: oben weiß, unten rot."
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Krakau",
+     "Danzig"
+    ]
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "PL"
+   },
+   "marker": {
+    "lat": 52.23,
+    "lon": 21.012,
+    "label": "Warschau"
+   },
+   "flag": {
+    "layout": "horizontal",
+    "ratio": [
+     8,
+     5
+    ],
+    "colors": [
+     {
+      "name": "Weiß",
+      "hex": "#FFFFFF"
+     },
+     {
+      "name": "Rot",
+      "hex": "#DC143C"
+     }
+    ]
+   },
+   "illustration": "dumpling",
+   "locationHint": "Polen liegt im Osten, neben Mecklenburg-Vorpommern, Brandenburg und Sachsen.",
+   "facts": [
+    {
+     "text": "Polen ist nach Frankreich das zweitgrößte Nachbarland.",
+     "optional": false
+    },
+    {
+     "text": "Die Forscherin Marie Curie wurde in Warschau geboren.",
+     "optional": false
+    },
+    {
+     "text": "In Polen spricht man Polnisch.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "CZ",
+   "kind": "nachbarland",
+   "name": "Tschechien",
+   "attributes": {
+    "capital": "Prag",
+    "direction": "Osten",
+    "directionAdj": "östlich",
+    "genitiv": "Tschechiens",
+    "zu": "zu Tschechien",
+    "aus": "aus Tschechien",
+    "grenztFrage": "Grenzt Tschechien an Deutschland?",
+    "neighbors": [
+     "PL",
+     "AT"
+    ],
+    "language": "Tschechisch",
+    "bordersGermany": true,
+    "sameDirection": "Polen und Tschechien",
+    "borderText": "Ja. Tschechien ist ein Nachbarland Deutschlands.",
+    "capitalInitial": "P",
+    "capitalLength": 4,
+    "flagHint": "Weiß und Rot mit einem blauen Dreieck links."
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Brünn"
+    ]
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "CZ"
+   },
+   "marker": {
+    "lat": 50.076,
+    "lon": 14.438,
+    "label": "Prag"
+   },
+   "flag": {
+    "layout": "hoist-triangle",
+    "ratio": [
+     3,
+     2
+    ],
+    "top": {
+     "name": "Weiß",
+     "hex": "#FFFFFF"
+    },
+    "bottom": {
+     "name": "Rot",
+     "hex": "#D7141A"
+    },
+    "triangle": {
+     "name": "Blau",
+     "hex": "#11457E"
+    }
+   },
+   "illustration": "bridge",
+   "locationHint": "Tschechien liegt im Südosten, neben Sachsen und Bayern.",
+   "facts": [
+    {
+     "text": "Tschechien grenzt an Bayern und Sachsen.",
+     "optional": false
+    },
+    {
+     "text": "Die Karlsbrücke in Prag ist über 600 Jahre alt.",
+     "optional": false
+    },
+    {
+     "text": "In Tschechien spricht man Tschechisch.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "AT",
+   "kind": "nachbarland",
+   "name": "Österreich",
+   "attributes": {
+    "capital": "Wien",
+    "direction": "Süden",
+    "directionAdj": "südlich",
+    "genitiv": "Österreichs",
+    "zu": "zu Österreich",
+    "aus": "aus Österreich",
+    "grenztFrage": "Grenzt Österreich an Deutschland?",
+    "neighbors": [
+     "CH",
+     "CZ"
+    ],
+    "language": "Deutsch",
+    "bordersGermany": true,
+    "sameDirection": "Österreich und die Schweiz",
+    "borderText": "Ja. Österreich ist ein Nachbarland Deutschlands.",
+    "capitalInitial": "W",
+    "capitalLength": 4,
+    "flagHint": "Rot, Weiß, Rot – drei Streifen übereinander."
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Salzburg",
+     "Innsbruck"
+    ]
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "AT"
+   },
+   "marker": {
+    "lat": 48.208,
+    "lon": 16.374,
+    "label": "Wien"
+   },
+   "flag": {
+    "layout": "horizontal",
+    "ratio": [
+     3,
+     2
+    ],
+    "colors": [
+     {
+      "name": "Rot",
+      "hex": "#C8102E"
+     },
+     {
+      "name": "Weiß",
+      "hex": "#FFFFFF"
+     },
+     {
+      "name": "Rot",
+      "hex": "#C8102E"
+     }
+    ]
+   },
+   "illustration": "violin",
+   "locationHint": "Österreich liegt im Süden, gleich neben Bayern.",
+   "facts": [
+    {
+     "text": "In Österreich spricht man Deutsch.",
+     "optional": false
+    },
+    {
+     "text": "Der Komponist Wolfgang Amadeus Mozart wurde in Salzburg geboren.",
+     "optional": false
+    },
+    {
+     "text": "Ein großer Teil Österreichs liegt in den Alpen.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "CH",
+   "kind": "nachbarland",
+   "name": "Schweiz",
+   "attributes": {
+    "capital": "Bern",
+    "direction": "Süden",
+    "directionAdj": "südlich",
+    "genitiv": "der Schweiz",
+    "zu": "zur Schweiz",
+    "aus": "aus der Schweiz",
+    "grenztFrage": "Grenzt die Schweiz an Deutschland?",
+    "neighbors": [
+     "AT",
+     "FR"
+    ],
+    "language": "Deutsch, Französisch, Italienisch und Rätoromanisch",
+    "bordersGermany": true,
+    "sameDirection": "Österreich und die Schweiz",
+    "borderText": "Ja. Die Schweiz ist ein Nachbarland Deutschlands.",
+    "capitalInitial": "B",
+    "capitalLength": 4,
+    "flagHint": "Ein weißes Kreuz auf rotem Quadrat."
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Zürich",
+     "Genf"
+    ]
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "CH"
+   },
+   "marker": {
+    "lat": 46.948,
+    "lon": 7.447,
+    "label": "Bern"
+   },
+   "flag": {
+    "layout": "centered-cross",
+    "ratio": [
+     1,
+     1
+    ],
+    "field": {
+     "name": "Rot",
+     "hex": "#DA291C"
+    },
+    "cross": {
+     "name": "Weiß",
+     "hex": "#FFFFFF"
+    }
+   },
+   "illustration": "cheese",
+   "locationHint": "Die Schweiz liegt im Süden, unterhalb von Baden-Württemberg.",
+   "facts": [
+    {
+     "text": "Die Schweiz hat vier Landessprachen: Deutsch, Französisch, Italienisch und Rätoromanisch.",
+     "optional": false,
+     "source": "ch-admin"
+    },
+    {
+     "text": "Die Flagge der Schweiz ist quadratisch.",
+     "optional": false
+    },
+    {
+     "text": "Bern heißt in der Schweiz offiziell „Bundesstadt“. Dort sitzen Regierung und Parlament.",
+     "optional": true,
+     "source": "ch-admin"
+    }
+   ],
+   "nameWithArticle": "die Schweiz"
+  },
+  {
+   "id": "FR",
+   "kind": "nachbarland",
+   "name": "Frankreich",
+   "attributes": {
+    "capital": "Paris",
+    "direction": "Westen",
+    "directionAdj": "westlich",
+    "genitiv": "Frankreichs",
+    "zu": "zu Frankreich",
+    "aus": "aus Frankreich",
+    "grenztFrage": "Grenzt Frankreich an Deutschland?",
+    "neighbors": [
+     "BE",
+     "LU",
+     "CH"
+    ],
+    "language": "Französisch",
+    "bordersGermany": true,
+    "sameDirection": "Frankreich, Luxemburg, Belgien und die Niederlande",
+    "borderText": "Ja. Frankreich ist ein Nachbarland Deutschlands.",
+    "capitalInitial": "P",
+    "capitalLength": 5,
+    "flagHint": "Drei senkrechte Streifen: Blau, Weiß, Rot."
+   },
+   "tags": [
+    "groesstes-nachbarland"
+   ],
+   "confusions": {
+    "capital": [
+     "Straßburg",
+     "Lyon"
+    ]
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "FR"
+   },
+   "marker": {
+    "lat": 48.857,
+    "lon": 2.352,
+    "label": "Paris"
+   },
+   "flag": {
+    "layout": "vertical",
+    "ratio": [
+     3,
+     2
+    ],
+    "colors": [
+     {
+      "name": "Blau",
+      "hex": "#000091"
+     },
+     {
+      "name": "Weiß",
+      "hex": "#FFFFFF"
+     },
+     {
+      "name": "Rot",
+      "hex": "#E1000F"
+     }
+    ]
+   },
+   "illustration": "tower",
+   "locationHint": "Frankreich liegt im Westen, neben dem Saarland, Rheinland-Pfalz und Baden-Württemberg.",
+   "facts": [
+    {
+     "text": "Frankreich ist das größte Nachbarland Deutschlands.",
+     "optional": false
+    },
+    {
+     "text": "Der Eiffelturm in Paris ist etwa 330 Meter hoch.",
+     "optional": false
+    },
+    {
+     "text": "In Frankreich spricht man Französisch.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "LU",
+   "kind": "nachbarland",
+   "name": "Luxemburg",
+   "attributes": {
+    "capital": "Luxemburg",
+    "direction": "Westen",
+    "directionAdj": "westlich",
+    "genitiv": "Luxemburgs",
+    "zu": "zu Luxemburg",
+    "aus": "aus Luxemburg",
+    "grenztFrage": "Grenzt Luxemburg an Deutschland?",
+    "neighbors": [
+     "BE",
+     "FR"
+    ],
+    "language": "Luxemburgisch, Französisch und Deutsch",
+    "bordersGermany": true,
+    "sameDirection": "Frankreich, Luxemburg, Belgien und die Niederlande",
+    "borderText": "Ja. Luxemburg ist ein Nachbarland Deutschlands.",
+    "capitalInitial": "L",
+    "capitalLength": 9,
+    "flagHint": "Rot, Weiß und Hellblau übereinander."
+   },
+   "tags": [
+    "kleinstes-nachbarland",
+    "gleichnamig"
+   ],
+   "confusions": {
+    "capital": [
+     "Esch an der Alzette"
+    ]
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "LU"
+   },
+   "marker": {
+    "lat": 49.612,
+    "lon": 6.132,
+    "label": "Luxemburg"
+   },
+   "flag": {
+    "layout": "horizontal",
+    "ratio": [
+     5,
+     3
+    ],
+    "colors": [
+     {
+      "name": "Rot",
+      "hex": "#EF3340"
+     },
+     {
+      "name": "Weiß",
+      "hex": "#FFFFFF"
+     },
+     {
+      "name": "Hellblau",
+      "hex": "#00A3E0"
+     }
+    ]
+   },
+   "illustration": "crown",
+   "locationHint": "Luxemburg ist sehr klein und liegt im Westen, neben Rheinland-Pfalz und dem Saarland.",
+   "facts": [
+    {
+     "text": "Luxemburg ist das kleinste Nachbarland Deutschlands.",
+     "optional": false
+    },
+    {
+     "text": "Das Land und seine Hauptstadt heißen beide Luxemburg.",
+     "optional": false
+    },
+    {
+     "text": "In Luxemburg spricht man Luxemburgisch, Französisch und Deutsch.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "BE",
+   "kind": "nachbarland",
+   "name": "Belgien",
+   "attributes": {
+    "capital": "Brüssel",
+    "direction": "Westen",
+    "directionAdj": "westlich",
+    "genitiv": "Belgiens",
+    "zu": "zu Belgien",
+    "aus": "aus Belgien",
+    "grenztFrage": "Grenzt Belgien an Deutschland?",
+    "neighbors": [
+     "NL",
+     "LU",
+     "FR"
+    ],
+    "language": "Niederländisch, Französisch und Deutsch",
+    "bordersGermany": true,
+    "sameDirection": "Frankreich, Luxemburg, Belgien und die Niederlande",
+    "borderText": "Ja. Belgien ist ein Nachbarland Deutschlands.",
+    "capitalInitial": "B",
+    "capitalLength": 7,
+    "flagHint": "Drei senkrechte Streifen: Schwarz, Gelb, Rot."
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Antwerpen",
+     "Lüttich"
+    ]
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "BE"
+   },
+   "marker": {
+    "lat": 50.85,
+    "lon": 4.352,
+    "label": "Brüssel"
+   },
+   "flag": {
+    "layout": "vertical",
+    "ratio": [
+     15,
+     13
+    ],
+    "colors": [
+     {
+      "name": "Schwarz",
+      "hex": "#000000"
+     },
+     {
+      "name": "Gelb",
+      "hex": "#FDDA24"
+     },
+     {
+      "name": "Rot",
+      "hex": "#EF3340"
+     }
+    ]
+   },
+   "illustration": "chocolate",
+   "locationHint": "Belgien liegt im Westen, neben Nordrhein-Westfalen und Rheinland-Pfalz.",
+   "facts": [
+    {
+     "text": "In Belgien spricht man Niederländisch, Französisch und Deutsch.",
+     "optional": false
+    },
+    {
+     "text": "In Brüssel arbeiten viele Einrichtungen der Europäischen Union.",
+     "optional": false,
+     "source": "eu"
+    },
+    {
+     "text": "Belgien ist bekannt für Schokolade und Waffeln.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "NL",
+   "kind": "nachbarland",
+   "name": "Niederlande",
+   "attributes": {
+    "capital": "Amsterdam",
+    "direction": "Westen",
+    "directionAdj": "westlich",
+    "genitiv": "der Niederlande",
+    "zu": "zu den Niederlanden",
+    "aus": "aus den Niederlanden",
+    "grenztFrage": "Grenzen die Niederlande an Deutschland?",
+    "neighbors": [
+     "BE",
+     "DK"
+    ],
+    "language": "Niederländisch",
+    "bordersGermany": true,
+    "sameDirection": "Frankreich, Luxemburg, Belgien und die Niederlande",
+    "borderText": "Ja. Die Niederlande sind ein Nachbarland Deutschlands.",
+    "capitalInitial": "A",
+    "capitalLength": 9,
+    "flagHint": "Rot, Weiß und Blau übereinander."
+   },
+   "tags": [],
+   "confusions": {
+    "capital": [
+     "Rotterdam",
+     "Den Haag"
+    ]
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "NL"
+   },
+   "marker": {
+    "lat": 52.368,
+    "lon": 4.904,
+    "label": "Amsterdam"
+   },
+   "flag": {
+    "layout": "horizontal",
+    "ratio": [
+     3,
+     2
+    ],
+    "colors": [
+     {
+      "name": "Rot",
+      "hex": "#AE1C28"
+     },
+     {
+      "name": "Weiß",
+      "hex": "#FFFFFF"
+     },
+     {
+      "name": "Blau",
+      "hex": "#21468B"
+     }
+    ]
+   },
+   "illustration": "windmill",
+   "locationHint": "Die Niederlande liegen im Westen, neben Niedersachsen und Nordrhein-Westfalen.",
+   "facts": [
+    {
+     "text": "Ein großer Teil des Landes liegt tiefer als der Meeresspiegel. Deiche schützen es.",
+     "optional": false
+    },
+    {
+     "text": "In den Niederlanden fahren sehr viele Menschen Fahrrad.",
+     "optional": false
+    },
+    {
+     "text": "Hauptstadt ist Amsterdam, aber Regierung und Parlament sitzen in Den Haag.",
+     "optional": true,
+     "source": "nl-gov"
+    }
+   ],
+   "nameWithArticle": "die Niederlande"
+  },
+  {
+   "id": "IT",
+   "kind": "land",
+   "name": "Italien",
+   "attributes": {
+    "capital": "Rom",
+    "bordersGermany": false,
+    "grenztFrage": "Grenzt Italien an Deutschland?",
+    "borderText": "Nein. Zwischen Italien und Deutschland liegen Österreich und die Schweiz.",
+    "capitalInitial": "R",
+    "capitalLength": 3
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "IT"
+   },
+   "facts": []
+  },
+  {
+   "id": "HU",
+   "kind": "land",
+   "name": "Ungarn",
+   "attributes": {
+    "capital": "Budapest",
+    "bordersGermany": false,
+    "grenztFrage": "Grenzt Ungarn an Deutschland?",
+    "borderText": "Nein. Ungarn liegt hinter Österreich.",
+    "capitalInitial": "B",
+    "capitalLength": 8
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "HU"
+   },
+   "facts": []
+  },
+  {
+   "id": "SK",
+   "kind": "land",
+   "name": "Slowakei",
+   "attributes": {
+    "capital": "Bratislava",
+    "bordersGermany": false,
+    "grenztFrage": "Grenzt die Slowakei an Deutschland?",
+    "borderText": "Nein. Zwischen der Slowakei und Deutschland liegen Tschechien und Österreich.",
+    "capitalInitial": "B",
+    "capitalLength": 10
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "SK"
+   },
+   "facts": [],
+   "nameWithArticle": "die Slowakei"
+  },
+  {
+   "id": "SE",
+   "kind": "land",
+   "name": "Schweden",
+   "attributes": {
+    "capital": "Stockholm",
+    "bordersGermany": false,
+    "grenztFrage": "Grenzt Schweden an Deutschland?",
+    "borderText": "Nein. Schweden liegt jenseits der Ostsee, nördlich von Dänemark.",
+    "capitalInitial": "S",
+    "capitalLength": 9
+   },
+   "map": {
+    "mapId": "europa",
+    "regionId": "SE"
+   },
+   "facts": []
+  },
+  {
+   "id": "rhein",
+   "kind": "fluss",
+   "name": "Rhein",
+   "nameWithArticle": "der Rhein",
+   "attributes": {},
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "rhein"
+   },
+   "illustration": "river",
+   "locationHint": "Der Rhein fließt im Westen von Süden nach Norden.",
+   "facts": [
+    {
+     "text": "Der Rhein fließt durch Mainz, Köln und Düsseldorf.",
+     "optional": false
+    },
+    {
+     "text": "Er mündet in den Niederlanden in die Nordsee.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "elbe",
+   "kind": "fluss",
+   "name": "Elbe",
+   "nameWithArticle": "die Elbe",
+   "attributes": {},
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "elbe"
+   },
+   "illustration": "river",
+   "locationHint": "Die Elbe kommt aus Tschechien und fließt nach Nordwesten bis Hamburg.",
+   "facts": [
+    {
+     "text": "Die Elbe fließt durch Dresden, Magdeburg und Hamburg.",
+     "optional": false
+    },
+    {
+     "text": "Sie mündet in die Nordsee.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "donau",
+   "kind": "fluss",
+   "name": "Donau",
+   "nameWithArticle": "die Donau",
+   "attributes": {},
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "donau"
+   },
+   "illustration": "river",
+   "locationHint": "Die Donau fließt im Süden durch Baden-Württemberg und Bayern nach Osten.",
+   "facts": [
+    {
+     "text": "Die Donau fließt durch Bayern und später auch durch Wien.",
+     "optional": false
+    },
+    {
+     "text": "Sie mündet ins Schwarze Meer.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "weser",
+   "kind": "fluss",
+   "name": "Weser",
+   "nameWithArticle": "die Weser",
+   "attributes": {},
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "weser"
+   },
+   "illustration": "river",
+   "locationHint": "Die Weser fließt durch Niedersachsen nach Norden.",
+   "facts": [
+    {
+     "text": "Die Weser fließt durch Bremen.",
+     "optional": false
+    },
+    {
+     "text": "Sie mündet bei Bremerhaven in die Nordsee.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "kind": "fluss",
+   "name": "Main",
+   "nameWithArticle": "der Main",
+   "attributes": {},
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "main"
+   },
+   "illustration": "river",
+   "locationHint": "Der Main fließt durch Bayern und Hessen nach Westen.",
+   "facts": [
+    {
+     "text": "Der Main fließt durch Frankfurt am Main.",
+     "optional": false
+    },
+    {
+     "text": "Bei Mainz mündet er in den Rhein.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "alpen",
+   "kind": "gebirge",
+   "name": "Alpen",
+   "nameWithArticle": "die Alpen",
+   "attributes": {},
+   "map": {
+    "mapId": "deutschland",
+    "regionId": "alpen"
+   },
+   "illustration": "alps",
+   "locationHint": "Die Alpen liegen ganz im Süden, an der Grenze zu Österreich.",
+   "facts": [
+    {
+     "text": "Die Alpen sind ein großes Hochgebirge im Süden.",
+     "optional": false
+    },
+    {
+     "text": "Die Zugspitze ist mit 2962 Metern der höchste Berg Deutschlands. Sie liegt in den Alpen.",
+     "optional": false,
+     "source": "bkg"
+    }
+   ],
+   "marker": {
+    "lat": 47.421,
+    "lon": 10.985,
+    "label": "Zugspitze"
+   }
+  },
+  {
+   "id": "nordsee",
+   "kind": "meer",
+   "name": "Nordsee",
+   "nameWithArticle": "die Nordsee",
+   "attributes": {},
+   "illustration": "sea",
+   "facts": [
+    {
+     "text": "An der Nordsee gibt es Ebbe und Flut und das Wattenmeer.",
+     "optional": false
+    },
+    {
+     "text": "Niedersachsen, Bremen, Hamburg und Schleswig-Holstein liegen an der Nordsee.",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": "ostsee",
+   "kind": "meer",
+   "name": "Ostsee",
+   "nameWithArticle": "die Ostsee",
+   "attributes": {},
+   "illustration": "sea",
+   "facts": [
+    {
+     "text": "Die Ostsee hat kaum Ebbe und Flut.",
+     "optional": false
+    },
+    {
+     "text": "Schleswig-Holstein und Mecklenburg-Vorpommern liegen an der Ostsee.",
+     "optional": false
+    }
+   ]
+  }
+ ],
+ "objectiveGroups": [
+  {
+   "id": "laender-karte",
+   "label": "Bundesländer auf der Karte",
+   "masteryVerb": "sicher erkannt",
+   "core": true
+  },
+  {
+   "id": "hauptstaedte",
+   "label": "Landeshauptstädte",
+   "masteryVerb": "sicher gelernt",
+   "core": true
+  },
+  {
+   "id": "hauptstadt-land",
+   "label": "Bundesland an der Hauptstadt erkennen",
+   "masteryVerb": "sicher erkannt",
+   "core": true
+  },
+  {
+   "id": "nachbarn-karte",
+   "label": "Nachbarländer auf der Karte",
+   "masteryVerb": "sicher erkannt",
+   "core": true
+  },
+  {
+   "id": "nachbar-hauptstaedte",
+   "label": "Hauptstädte der Nachbarländer",
+   "masteryVerb": "sicher gelernt",
+   "core": true
+  },
+  {
+   "id": "flaggen",
+   "label": "Flaggen der Nachbarländer",
+   "masteryVerb": "sicher erkannt",
+   "core": true
+  },
+  {
+   "id": "richtungen",
+   "label": "Himmelsrichtungen",
+   "masteryVerb": "sicher gelernt",
+   "core": true
+  },
+  {
+   "id": "grenzen",
+   "label": "Grenzt an Deutschland?",
+   "masteryVerb": "sicher gelernt",
+   "core": true
+  },
+  {
+   "id": "wissen",
+   "label": "Grundwissen Deutschland",
+   "masteryVerb": "sicher gelernt",
+   "core": true
+  },
+  {
+   "id": "physisch",
+   "label": "Flüsse, Meere und Berge (Zusatz)",
+   "masteryVerb": "sicher gelernt",
+   "core": false
+  },
+  {
+   "id": "zusatz",
+   "label": "Zusatzwissen",
+   "masteryVerb": "sicher gelernt",
+   "core": false
+  }
+ ],
+ "objectiveTemplates": [
+  {
+   "id": "lage-land",
+   "group": "laender-karte",
+   "label": "{name} auf der Karte finden",
+   "appliesTo": {
+    "kinds": [
+     "bundesland"
+    ]
+   }
+  },
+  {
+   "id": "hauptstadt",
+   "group": "hauptstaedte",
+   "label": "Landeshauptstadt {attr.von} kennen",
+   "appliesTo": {
+    "kinds": [
+     "bundesland"
+    ]
+   }
+  },
+  {
+   "id": "land-zur-hauptstadt",
+   "group": "hauptstadt-land",
+   "label": "{name} an der Hauptstadt {attr.capital} erkennen",
+   "appliesTo": {
+    "kinds": [
+     "bundesland"
+    ]
+   }
+  },
+  {
+   "id": "lage-nachbar",
+   "group": "nachbarn-karte",
+   "label": "{name} auf der Karte finden",
+   "appliesTo": {
+    "kinds": [
+     "nachbarland"
+    ]
+   }
+  },
+  {
+   "id": "hauptstadt-nachbar",
+   "group": "nachbar-hauptstaedte",
+   "label": "Hauptstadt {attr.genitiv} kennen",
+   "appliesTo": {
+    "kinds": [
+     "nachbarland"
+    ]
+   }
+  },
+  {
+   "id": "flagge",
+   "group": "flaggen",
+   "label": "Flagge {attr.genitiv} erkennen",
+   "appliesTo": {
+    "kinds": [
+     "nachbarland"
+    ]
+   }
+  },
+  {
+   "id": "richtung",
+   "group": "richtungen",
+   "label": "Himmelsrichtung von {name} kennen",
+   "appliesTo": {
+    "kinds": [
+     "nachbarland"
+    ]
+   }
+  },
+  {
+   "id": "grenze",
+   "group": "grenzen",
+   "label": "Wissen, ob {name} an Deutschland grenzt",
+   "appliesTo": {
+    "kinds": [
+     "nachbarland",
+     "land"
+    ]
+   }
+  },
+  {
+   "id": "physisch",
+   "group": "physisch",
+   "label": "{name} kennen",
+   "appliesTo": {
+    "kinds": [
+     "fluss",
+     "gebirge",
+     "meer"
+    ]
+   },
+   "core": false
+  }
+ ],
+ "objectives": [
+  {
+   "id": "wissen-16",
+   "group": "wissen",
+   "label": "Deutschland hat 16 Bundesländer"
+  },
+  {
+   "id": "wissen-berlin",
+   "group": "wissen",
+   "label": "Berlin ist die Hauptstadt Deutschlands"
+  },
+  {
+   "id": "wissen-stadtstaaten",
+   "group": "wissen",
+   "label": "Berlin, Hamburg und Bremen sind Stadtstaaten"
+  },
+  {
+   "id": "wissen-bremen",
+   "group": "wissen",
+   "label": "Bremen besteht aus Bremen und Bremerhaven"
+  },
+  {
+   "id": "wissen-landeshauptstadt",
+   "group": "wissen",
+   "label": "Landeshauptstadt ist nicht immer die größte Stadt"
+  },
+  {
+   "id": "wissen-nachbarn",
+   "group": "wissen",
+   "label": "Deutschland hat 9 Nachbarländer"
+  },
+  {
+   "id": "ordnen-nord-sued",
+   "group": "richtungen",
+   "label": "Landeshauptstädte von Norden nach Süden ordnen"
+  },
+  {
+   "id": "zusatz-bern",
+   "group": "zusatz",
+   "label": "Bern ist die Schweizer Bundesstadt",
+   "core": false
+  },
+  {
+   "id": "zusatz-den-haag",
+   "group": "zusatz",
+   "label": "Regierungssitz der Niederlande ist Den Haag",
+   "core": false
+  }
+ ],
+ "taskTemplates": [
+  {
+   "id": "karte-land",
+   "objective": "lage-land",
+   "kind": "map",
+   "mapId": "deutschland",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "answer": {
+    "type": "entity"
+   },
+   "prompt": "Finde {nameWithArticle} auf der Karte.",
+   "explanation": "{locationHint}",
+   "hints": [
+    "{locationHint}"
+   ],
+   "story": "Der Entdeckerzug will nach {nameWithArticle}."
+  },
+  {
+   "id": "hauptstadt-auswahl",
+   "objective": "hauptstadt",
+   "kind": "choice",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "answer": {
+    "type": "field",
+    "field": "capital"
+   },
+   "prompt": "Wie heißt die Landeshauptstadt {attr.von}?",
+   "explanation": "{attr.capital} ist die Landeshauptstadt {attr.von}.",
+   "hints": [
+    "Die Landeshauptstadt beginnt mit dem Buchstaben „{attr.capitalInitial}“."
+   ],
+   "story": "Ein Brief soll in die Landeshauptstadt {attr.von}."
+  },
+  {
+   "id": "hauptstadt-tippen",
+   "objective": "hauptstadt",
+   "kind": "text",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "answer": {
+    "type": "field",
+    "field": "capital"
+   },
+   "prompt": "Schreibe die Landeshauptstadt {attr.von}.",
+   "explanation": "{attr.capital} ist die Landeshauptstadt {attr.von}.",
+   "hints": [
+    "Sie beginnt mit „{attr.capitalInitial}“.",
+    "Sie hat {attr.capitalLength} Buchstaben."
+   ]
+  },
+  {
+   "id": "land-aus-hauptstadt",
+   "objective": "land-zur-hauptstadt",
+   "kind": "choice",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "answer": {
+    "type": "entity"
+   },
+   "prompt": "{attr.capital} ist eine Landeshauptstadt. Zu welchem Bundesland gehört sie?",
+   "explanation": "{attr.capital} ist die Landeshauptstadt {attr.von}.",
+   "hints": [
+    "{locationHint}"
+   ]
+  },
+  {
+   "id": "land-aus-hauptstadt-karte",
+   "objective": "land-zur-hauptstadt",
+   "kind": "map",
+   "mapId": "deutschland",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "answer": {
+    "type": "entity"
+   },
+   "prompt": "In welchem Bundesland liegt {attr.capital}? Tippe es an.",
+   "explanation": "{attr.capital} ist die Landeshauptstadt {attr.von}.",
+   "hints": [
+    "{locationHint}"
+   ],
+   "story": "Ein Paket muss nach {attr.capital}."
+  },
+  {
+   "id": "karte-nachbar",
+   "objective": "lage-nachbar",
+   "kind": "map",
+   "mapId": "europa",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "answer": {
+    "type": "entity"
+   },
+   "prompt": "Finde {nameWithArticle} auf der Karte.",
+   "explanation": "{locationHint}",
+   "hints": [
+    "{locationHint}"
+   ],
+   "story": "Ein Brief kommt {attr.aus}. Zeig dem Postboten, wo das Land liegt."
+  },
+  {
+   "id": "nachbar-hauptstadt",
+   "objective": "hauptstadt-nachbar",
+   "kind": "choice",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "answer": {
+    "type": "field",
+    "field": "capital"
+   },
+   "prompt": "Wie heißt die Hauptstadt {attr.genitiv}?",
+   "explanation": "{attr.capital} ist die Hauptstadt {attr.genitiv}.",
+   "hints": [
+    "Die Hauptstadt beginnt mit „{attr.capitalInitial}“."
+   ]
+  },
+  {
+   "id": "nachbar-aus-hauptstadt",
+   "objective": "hauptstadt-nachbar",
+   "kind": "choice",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "answer": {
+    "type": "entity"
+   },
+   "prompt": "{attr.capital} ist die Hauptstadt von welchem Nachbarland?",
+   "explanation": "{attr.capital} ist die Hauptstadt {attr.genitiv}.",
+   "hints": [
+    "{locationHint}"
+   ]
+  },
+  {
+   "id": "nachbar-hauptstadt-tippen",
+   "objective": "hauptstadt-nachbar",
+   "kind": "text",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "answer": {
+    "type": "field",
+    "field": "capital"
+   },
+   "prompt": "Schreibe die Hauptstadt {attr.genitiv}.",
+   "explanation": "{attr.capital} ist die Hauptstadt {attr.genitiv}.",
+   "hints": [
+    "Sie beginnt mit „{attr.capitalInitial}“.",
+    "Sie hat {attr.capitalLength} Buchstaben."
+   ]
+  },
+  {
+   "id": "flagge-erkennen",
+   "objective": "flagge",
+   "kind": "choice",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "answer": {
+    "type": "entity"
+   },
+   "media": "flag",
+   "prompt": "Zu welchem Land gehört diese Flagge?",
+   "explanation": "Das ist die Flagge {attr.genitiv}.",
+   "hints": [
+    "{attr.flagHint}"
+   ]
+  },
+  {
+   "id": "flagge-waehlen",
+   "objective": "flagge",
+   "kind": "choice",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "answer": {
+    "type": "entity"
+   },
+   "optionsAs": "flag",
+   "prompt": "Welche Flagge gehört {attr.zu}?",
+   "explanation": "Das ist die Flagge {attr.genitiv}.",
+   "hints": [
+    "{attr.flagHint}"
+   ]
+  },
+  {
+   "id": "flagge-karte",
+   "objective": "flagge",
+   "kind": "map",
+   "mapId": "europa",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "answer": {
+    "type": "entity"
+   },
+   "media": "flag",
+   "prompt": "Finde das Land mit dieser Flagge auf der Karte.",
+   "explanation": "Das ist die Flagge {attr.genitiv}.",
+   "hints": [
+    "{attr.flagHint}",
+    "{locationHint}"
+   ]
+  },
+  {
+   "id": "richtung-auswahl",
+   "objective": "richtung",
+   "kind": "choice",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "answer": {
+    "type": "fixed-options",
+    "field": "direction",
+    "options": [
+     "Norden",
+     "Osten",
+     "Süden",
+     "Westen"
+    ]
+   },
+   "prompt": "In welcher Himmelsrichtung von Deutschland aus findest du {nameWithArticle}?",
+   "explanation": "{locationHint}",
+   "hints": [
+    "{locationHint}"
+   ]
+  },
+  {
+   "id": "richtung-karte",
+   "objective": "richtung",
+   "kind": "map",
+   "mapId": "europa",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "answer": {
+    "type": "same-field",
+    "field": "direction"
+   },
+   "prompt": "Finde ein Nachbarland, das {attr.directionAdj} von Deutschland liegt.",
+   "explanation": "Im {attr.direction} liegen: {attr.sameDirection}.",
+   "hints": [
+    "Norden ist oben, Süden ist unten, Westen ist links und Osten ist rechts."
+   ]
+  },
+  {
+   "id": "grenze-janein",
+   "objective": "grenze",
+   "kind": "choice",
+   "pool": {
+    "kinds": [
+     "nachbarland",
+     "land"
+    ]
+   },
+   "answer": {
+    "type": "boolean",
+    "field": "bordersGermany"
+   },
+   "prompt": "{attr.grenztFrage}",
+   "explanation": "{attr.borderText}",
+   "hints": [
+    "Deutschland hat genau neun Nachbarländer. Schau auf die Karte!"
+   ]
+  },
+  {
+   "id": "physisch-karte",
+   "objective": "physisch",
+   "kind": "map",
+   "mapId": "deutschland",
+   "pool": {
+    "kinds": [
+     "fluss",
+     "gebirge"
+    ]
+   },
+   "answer": {
+    "type": "entity"
+   },
+   "prompt": "Finde {nameWithArticle} auf der Karte.",
+   "explanation": "{locationHint}",
+   "hints": [
+    "{locationHint}"
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "w-16",
+   "kind": "choice",
+   "objective": "wissen-16",
+   "prompt": "Aus wie vielen Bundesländern besteht Deutschland?",
+   "options": [
+    "16",
+    "12",
+    "14",
+    "18"
+   ],
+   "correct": [
+    "16"
+   ],
+   "explanation": "Deutschland besteht aus 16 Bundesländern.",
+   "hints": [
+    "Es sind mehr als 15 und weniger als 17."
+   ],
+   "illustration": "map"
+  },
+  {
+   "kind": "text",
+   "objective": "wissen-16",
+   "prompt": "Wie viele Bundesländer hat Deutschland? Schreibe die Zahl.",
+   "accepted": [
+    "16",
+    "sechzehn"
+   ],
+   "explanation": "Deutschland hat 16 Bundesländer.",
+   "hints": [
+    "Zähle die Stempel-Felder für Bundesländer in deinem Entdeckerpass."
+   ],
+   "illustration": "map",
+   "id": "w-16-text"
+  },
+  {
+   "id": "w-berlin",
+   "kind": "choice",
+   "objective": "wissen-berlin",
+   "prompt": "Welche Stadt ist die Hauptstadt von ganz Deutschland?",
+   "options": [
+    "Berlin",
+    "Bonn",
+    "München",
+    "Hamburg"
+   ],
+   "correct": [
+    "Berlin"
+   ],
+   "explanation": "Berlin ist die Hauptstadt Deutschlands. Berlin ist außerdem ein eigenes Bundesland.",
+   "hints": [
+    "Im Wappen dieser Stadt ist ein Bär."
+   ],
+   "illustration": "gate"
+  },
+  {
+   "id": "w-stadtstaaten",
+   "kind": "choice",
+   "objective": "wissen-stadtstaaten",
+   "prompt": "Welche drei Bundesländer sind Stadtstaaten?",
+   "options": [
+    "Berlin, Hamburg und Bremen",
+    "Berlin, München und Köln",
+    "Hamburg, Kiel und Bremen",
+    "Berlin, Dresden und Hamburg"
+   ],
+   "correct": [
+    "Berlin, Hamburg und Bremen"
+   ],
+   "explanation": "Berlin, Hamburg und Bremen sind Stadtstaaten: Stadt und Bundesland zugleich.",
+   "hints": [
+    "Ein Stadtstaat ist eine Stadt, die selbst ein Bundesland ist."
+   ]
+  },
+  {
+   "id": "w-bremen",
+   "kind": "choice",
+   "objective": "wissen-bremen",
+   "prompt": "Aus welchen zwei Städten besteht das Bundesland Bremen?",
+   "options": [
+    "Bremen und Bremerhaven",
+    "Bremen und Hamburg",
+    "Bremen und Hannover",
+    "Bremen und Oldenburg"
+   ],
+   "correct": [
+    "Bremen und Bremerhaven"
+   ],
+   "explanation": "Zum Bundesland Bremen gehören die Städte Bremen und Bremerhaven.",
+   "hints": [
+    "Die zweite Stadt liegt am Meer und hat „Bremen“ im Namen."
+   ],
+   "illustration": "town-musicians"
+  },
+  {
+   "id": "w-frankfurt",
+   "kind": "choice",
+   "objective": "wissen-landeshauptstadt",
+   "prompt": "Ist Frankfurt am Main die Landeshauptstadt von Hessen?",
+   "options": [
+    "Ja",
+    "Nein"
+   ],
+   "correct": [
+    "Nein"
+   ],
+   "explanation": "Nein. Frankfurt am Main ist die größte Stadt Hessens, aber die Landeshauptstadt ist Wiesbaden.",
+   "hints": [
+    "Die Landeshauptstadt von Hessen beginnt mit „W“."
+   ],
+   "illustration": "skyscraper"
+  },
+  {
+   "id": "w-koeln",
+   "kind": "choice",
+   "objective": "wissen-landeshauptstadt",
+   "prompt": "Ist Köln die Landeshauptstadt von Nordrhein-Westfalen?",
+   "options": [
+    "Ja",
+    "Nein"
+   ],
+   "correct": [
+    "Nein"
+   ],
+   "explanation": "Nein. Köln ist die größte Stadt Nordrhein-Westfalens, aber die Landeshauptstadt ist Düsseldorf.",
+   "hints": [
+    "Die Landeshauptstadt von Nordrhein-Westfalen beginnt mit „D“."
+   ],
+   "illustration": "cathedral"
+  },
+  {
+   "id": "w-groesste",
+   "kind": "choice",
+   "objective": "wissen-landeshauptstadt",
+   "prompt": "Ist eine Landeshauptstadt immer die größte Stadt ihres Bundeslandes?",
+   "options": [
+    "Ja",
+    "Nein"
+   ],
+   "correct": [
+    "Nein"
+   ],
+   "explanation": "Nein. In Hessen ist Frankfurt am Main größer als Wiesbaden, in Nordrhein-Westfalen ist Köln größer als Düsseldorf.",
+   "hints": [
+    "Denk an Hessen: Welche Stadt ist dort am größten?"
+   ]
+  },
+  {
+   "id": "w-muenchen",
+   "kind": "choice",
+   "objective": "wissen-landeshauptstadt",
+   "prompt": "Welche Stadt ist die Landeshauptstadt von Bayern?",
+   "options": [
+    "München",
+    "Nürnberg",
+    "Augsburg",
+    "Regensburg"
+   ],
+   "correct": [
+    "München"
+   ],
+   "explanation": "München ist die Landeshauptstadt von Bayern.",
+   "hints": [
+    "Sie beginnt mit „M“."
+   ],
+   "illustration": "mountain"
+  },
+  {
+   "id": "w-nachbarn",
+   "kind": "choice",
+   "objective": "wissen-nachbarn",
+   "prompt": "Wie viele Nachbarländer hat Deutschland?",
+   "options": [
+    "9",
+    "5",
+    "7",
+    "11"
+   ],
+   "correct": [
+    "9"
+   ],
+   "explanation": "Deutschland hat neun Nachbarländer – so viele wie kein anderes Land in Europa.",
+   "hints": [
+    "Zähle die Länder rund um Deutschland auf der Karte."
+   ],
+   "illustration": "compass"
+  },
+  {
+   "id": "z-bern",
+   "kind": "choice",
+   "objective": "zusatz-bern",
+   "prompt": "Wie nennt man Bern in der Schweiz offiziell?",
+   "options": [
+    "Bundesstadt",
+    "Königsstadt",
+    "Landesdorf"
+   ],
+   "correct": [
+    "Bundesstadt"
+   ],
+   "explanation": "In der Schweiz heißt Bern offiziell „Bundesstadt“. Dort sitzen Regierung und Parlament.",
+   "hints": [
+    "Deutschland ist eine Bundesrepublik – und die Schweiz hat eine …?"
+   ],
+   "illustration": "cheese"
+  },
+  {
+   "id": "z-den-haag",
+   "kind": "choice",
+   "objective": "zusatz-den-haag",
+   "prompt": "In welcher Stadt sitzt die Regierung der Niederlande?",
+   "options": [
+    "Den Haag",
+    "Amsterdam",
+    "Rotterdam",
+    "Utrecht"
+   ],
+   "correct": [
+    "Den Haag"
+   ],
+   "explanation": "Die Regierung sitzt in Den Haag. Die Hauptstadt ist trotzdem Amsterdam.",
+   "hints": [
+    "Die Stadt hat einen Artikel im Namen."
+   ],
+   "illustration": "windmill"
+  },
+  {
+   "id": "p-koeln",
+   "kind": "choice",
+   "objective": "physisch:rhein",
+   "prompt": "Welcher Fluss fließt durch Köln?",
+   "options": [
+    "Rhein",
+    "Elbe",
+    "Donau",
+    "Weser"
+   ],
+   "correct": [
+    "Rhein"
+   ],
+   "explanation": "Der Rhein fließt durch Köln.",
+   "hints": [
+    "Der Fluss fließt im Westen Deutschlands."
+   ],
+   "illustration": "river"
+  },
+  {
+   "id": "p-hamburg",
+   "kind": "choice",
+   "objective": "physisch:elbe",
+   "prompt": "Welcher Fluss fließt durch Dresden und Hamburg?",
+   "options": [
+    "Elbe",
+    "Rhein",
+    "Main",
+    "Donau"
+   ],
+   "correct": [
+    "Elbe"
+   ],
+   "explanation": "Die Elbe fließt durch Dresden, Magdeburg und Hamburg.",
+   "hints": [
+    "Der Fluss beginnt mit „E“."
+   ],
+   "illustration": "river"
+  },
+  {
+   "id": "p-donau",
+   "kind": "choice",
+   "objective": "physisch:donau",
+   "prompt": "In welches Meer mündet die Donau?",
+   "options": [
+    "Schwarzes Meer",
+    "Nordsee",
+    "Ostsee",
+    "Mittelmeer"
+   ],
+   "correct": [
+    "Schwarzes Meer"
+   ],
+   "explanation": "Die Donau fließt nach Osten und mündet ins Schwarze Meer.",
+   "hints": [
+    "Die Donau fließt nach Osten – weit weg von Nord- und Ostsee."
+   ],
+   "illustration": "river"
+  },
+  {
+   "id": "p-bremen",
+   "kind": "choice",
+   "objective": "physisch:weser",
+   "prompt": "Welcher Fluss fließt durch Bremen?",
+   "options": [
+    "Weser",
+    "Elbe",
+    "Main",
+    "Rhein"
+   ],
+   "correct": [
+    "Weser"
+   ],
+   "explanation": "Die Weser fließt durch Bremen und mündet bei Bremerhaven in die Nordsee.",
+   "hints": [
+    "Der Fluss beginnt mit „W“."
+   ],
+   "illustration": "town-musicians"
+  },
+  {
+   "id": "p-main",
+   "kind": "choice",
+   "objective": "physisch:main",
+   "prompt": "Welcher Fluss mündet bei Mainz in den Rhein?",
+   "options": [
+    "Main",
+    "Elbe",
+    "Weser",
+    "Donau"
+   ],
+   "correct": [
+    "Main"
+   ],
+   "explanation": "Der Main fließt durch Frankfurt am Main und mündet bei Mainz in den Rhein.",
+   "hints": [
+    "Die Stadt Frankfurt trägt den Namen des Flusses."
+   ],
+   "illustration": "river"
+  },
+  {
+   "id": "p-zugspitze",
+   "kind": "choice",
+   "objective": "physisch:alpen",
+   "prompt": "Wie heißt der höchste Berg Deutschlands?",
+   "options": [
+    "Zugspitze",
+    "Brocken",
+    "Feldberg",
+    "Watzmann"
+   ],
+   "correct": [
+    "Zugspitze"
+   ],
+   "explanation": "Die Zugspitze ist 2962 Meter hoch und liegt in den Alpen.",
+   "hints": [
+    "Der Berg liegt in den Alpen in Bayern."
+   ],
+   "illustration": "alps"
+  },
+  {
+   "id": "p-watt",
+   "kind": "choice",
+   "objective": "physisch:nordsee",
+   "prompt": "An welchem Meer gibt es das Wattenmeer mit Ebbe und Flut?",
+   "options": [
+    "Nordsee",
+    "Ostsee"
+   ],
+   "correct": [
+    "Nordsee"
+   ],
+   "explanation": "An der Nordsee gibt es Ebbe und Flut und das Wattenmeer.",
+   "hints": [
+    "Die Ostsee hat kaum Ebbe und Flut."
+   ],
+   "illustration": "sea"
+  },
+  {
+   "id": "p-ostsee",
+   "kind": "choice",
+   "objective": "physisch:ostsee",
+   "prompt": "An welchem Meer liegt Mecklenburg-Vorpommern?",
+   "options": [
+    "Ostsee",
+    "Nordsee"
+   ],
+   "correct": [
+    "Ostsee"
+   ],
+   "explanation": "Mecklenburg-Vorpommern liegt an der Ostsee.",
+   "hints": [
+    "Das Meer liegt im Nordosten."
+   ],
+   "illustration": "cliffs"
+  }
+ ],
+ "riddles": [
+  {
+   "id": "r-sachsen",
+   "objective": "land-zur-hauptstadt:DE-SN",
+   "answer": "DE-SN",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "mode": "choice",
+   "clues": [
+    {
+     "text": "Meine Landeshauptstadt heißt Dresden.",
+     "check": {
+      "op": "eq",
+      "field": "capital",
+      "value": "Dresden"
+     }
+    }
+   ],
+   "explanation": "Dresden ist die Landeshauptstadt von Sachsen."
+  },
+  {
+   "id": "r-norden",
+   "objective": "lage-land:DE-SH",
+   "answer": "DE-SH",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "mode": "map",
+   "mapId": "deutschland",
+   "clues": [
+    {
+     "text": "Ich grenze an Dänemark.",
+     "check": {
+      "op": "includes",
+      "field": "borderCountries",
+      "value": "DK"
+     }
+    },
+    {
+     "text": "Ich liege ganz im Norden Deutschlands.",
+     "check": {
+      "op": "tag",
+      "value": "noerdlichstes"
+     }
+    }
+   ],
+   "explanation": "Schleswig-Holstein ist das nördlichste Bundesland und grenzt an Dänemark."
+  },
+  {
+   "id": "r-elbe",
+   "objective": "lage-land:DE-HH",
+   "answer": "DE-HH",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "mode": "map",
+   "mapId": "deutschland",
+   "clues": [
+    {
+     "text": "Ich bin ein Stadtstaat.",
+     "check": {
+      "op": "tag",
+      "value": "stadtstaat"
+     }
+    },
+    {
+     "text": "Durch mich fließt die Elbe.",
+     "check": {
+      "op": "includes",
+      "field": "fluesse",
+      "value": "Elbe"
+     }
+    }
+   ],
+   "explanation": "Hamburg ist ein Stadtstaat an der Elbe."
+  },
+  {
+   "id": "r-wien",
+   "objective": "hauptstadt-nachbar:AT",
+   "answer": "AT",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "mode": "choice",
+   "clues": [
+    {
+     "text": "Meine Hauptstadt heißt Wien.",
+     "check": {
+      "op": "eq",
+      "field": "capital",
+      "value": "Wien"
+     }
+    }
+   ],
+   "explanation": "Wien ist die Hauptstadt Österreichs."
+  },
+  {
+   "id": "r-prag",
+   "objective": "hauptstadt-nachbar:CZ",
+   "answer": "CZ",
+   "pool": {
+    "kinds": [
+     "nachbarland",
+     "land"
+    ]
+   },
+   "mode": "choice",
+   "clues": [
+    {
+     "text": "Ich grenze an Deutschland.",
+     "check": {
+      "op": "eq",
+      "field": "bordersGermany",
+      "value": true
+     }
+    },
+    {
+     "text": "Meine Hauptstadt ist Prag.",
+     "check": {
+      "op": "eq",
+      "field": "capital",
+      "value": "Prag"
+     }
+    }
+   ],
+   "explanation": "Tschechien grenzt an Deutschland, seine Hauptstadt ist Prag."
+  },
+  {
+   "id": "r-berlin-ring",
+   "objective": "lage-land:DE-BB",
+   "answer": "DE-BB",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "mode": "map",
+   "mapId": "deutschland",
+   "clues": [
+    {
+     "text": "Ich grenze an Polen.",
+     "check": {
+      "op": "includes",
+      "field": "borderCountries",
+      "value": "PL"
+     }
+    },
+    {
+     "text": "Ich liege rund um die Hauptstadt Deutschlands herum.",
+     "check": {
+      "op": "tag",
+      "value": "umschliesst-berlin"
+     }
+    }
+   ],
+   "explanation": "Brandenburg umschließt Berlin und grenzt an Polen."
+  },
+  {
+   "id": "r-gross",
+   "objective": "lage-land:DE-BY",
+   "answer": "DE-BY",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "mode": "map",
+   "mapId": "deutschland",
+   "clues": [
+    {
+     "text": "Bei mir steht der höchste Berg Deutschlands.",
+     "check": {
+      "op": "tag",
+      "value": "zugspitze"
+     }
+    },
+    {
+     "text": "Ich bin das größte Bundesland.",
+     "check": {
+      "op": "tag",
+      "value": "groesstes"
+     }
+    }
+   ],
+   "explanation": "Bayern ist das größte Bundesland. Dort steht die Zugspitze."
+  },
+  {
+   "id": "r-klein",
+   "objective": "lage-land:DE-HB",
+   "answer": "DE-HB",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "mode": "map",
+   "mapId": "deutschland",
+   "clues": [
+    {
+     "text": "Ich bestehe aus zwei Städten.",
+     "check": {
+      "op": "tag",
+      "value": "zwei-staedte"
+     }
+    },
+    {
+     "text": "Ich bin das kleinste Bundesland.",
+     "check": {
+      "op": "tag",
+      "value": "kleinstes"
+     }
+    }
+   ],
+   "explanation": "Bremen ist das kleinste Bundesland und besteht aus Bremen und Bremerhaven."
+  },
+  {
+   "id": "r-lux",
+   "objective": "lage-nachbar:LU",
+   "answer": "LU",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "mode": "map",
+   "mapId": "europa",
+   "clues": [
+    {
+     "text": "Ich heiße genauso wie meine Hauptstadt.",
+     "check": {
+      "op": "tag",
+      "value": "gleichnamig"
+     }
+    },
+    {
+     "text": "Ich bin das kleinste Nachbarland Deutschlands.",
+     "check": {
+      "op": "tag",
+      "value": "kleinstes-nachbarland"
+     }
+    }
+   ],
+   "explanation": "Luxemburg ist das kleinste Nachbarland. Land und Hauptstadt heißen Luxemburg."
+  },
+  {
+   "id": "r-nord-nachbar",
+   "objective": "richtung:DK",
+   "answer": "DK",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "mode": "choice",
+   "clues": [
+    {
+     "text": "Ich bin das einzige Nachbarland im Norden.",
+     "check": {
+      "op": "eq",
+      "field": "direction",
+      "value": "Norden"
+     }
+    }
+   ],
+   "explanation": "Dänemark ist das einzige Nachbarland im Norden."
+  },
+  {
+   "id": "r-wiesbaden",
+   "objective": "land-zur-hauptstadt:DE-HE",
+   "answer": "DE-HE",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "mode": "choice",
+   "clues": [
+    {
+     "text": "In mir liegt die Stadt Frankfurt am Main.",
+     "check": {
+      "op": "includes",
+      "field": "bekannteStaedte",
+      "value": "Frankfurt am Main"
+     }
+    },
+    {
+     "text": "Meine Landeshauptstadt ist Wiesbaden.",
+     "check": {
+      "op": "eq",
+      "field": "capital",
+      "value": "Wiesbaden"
+     }
+    }
+   ],
+   "explanation": "Frankfurt am Main liegt in Hessen. Die Landeshauptstadt von Hessen ist Wiesbaden."
+  },
+  {
+   "id": "r-duesseldorf",
+   "objective": "land-zur-hauptstadt:DE-NW",
+   "answer": "DE-NW",
+   "pool": {
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   "mode": "choice",
+   "clues": [
+    {
+     "text": "In mir wohnen die meisten Menschen.",
+     "check": {
+      "op": "tag",
+      "value": "meiste-einwohner"
+     }
+    },
+    {
+     "text": "Meine Landeshauptstadt ist Düsseldorf – nicht Köln.",
+     "check": {
+      "op": "eq",
+      "field": "capital",
+      "value": "Düsseldorf"
+     }
+    }
+   ],
+   "explanation": "In Nordrhein-Westfalen wohnen die meisten Menschen. Die Landeshauptstadt ist Düsseldorf."
+  },
+  {
+   "id": "r-groesstes-nachbar",
+   "objective": "lage-nachbar:FR",
+   "answer": "FR",
+   "pool": {
+    "kinds": [
+     "nachbarland"
+    ]
+   },
+   "mode": "map",
+   "mapId": "europa",
+   "clues": [
+    {
+     "text": "Ich liege westlich von Deutschland.",
+     "check": {
+      "op": "eq",
+      "field": "direction",
+      "value": "Westen"
+     }
+    },
+    {
+     "text": "Ich bin das größte Nachbarland Deutschlands.",
+     "check": {
+      "op": "tag",
+      "value": "groesstes-nachbarland"
+     }
+    }
+   ],
+   "explanation": "Frankreich ist das größte Nachbarland und liegt im Westen."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "k1",
+   "title": "Willkommen an Bord",
+   "description": "Lerne Deutschland und seine 16 Bundesländer kennen.",
+   "illustration": "map",
+   "required": true,
+   "activities": [
+    {
+     "id": "entdecken-laender",
+     "title": "Deutschland erkunden",
+     "gameType": "explore",
+     "estimatedMinutes": 6,
+     "config": {
+      "pool": {
+       "kinds": [
+        "bundesland"
+       ]
+      },
+      "mapId": "deutschland",
+      "fields": [
+       {
+        "field": "capital",
+        "label": "Landeshauptstadt"
+       }
+      ]
+     },
+     "rewards": {
+      "items": [
+       "landkarte"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "map",
+     "subtitle": "Tippe die Bundesländer an"
+    },
+    {
+     "id": "start-wissen",
+     "title": "Erste Fragen",
+     "gameType": "multiple-choice",
+     "estimatedMinutes": 3,
+     "config": {
+      "tasks": [
+       "w-16",
+       "w-berlin",
+       "w-stadtstaaten",
+       "w-bremen",
+       "w-nachbarn"
+      ],
+      "rounds": 5
+     },
+     "rewards": {
+      "items": [
+       "brandenburger-tor"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "gate",
+     "subtitle": "Was weißt du schon?"
+    }
+   ],
+   "unlockAfter": []
+  },
+  {
+   "id": "k2",
+   "title": "Der Entdeckerzug",
+   "description": "Fahre mit dem Zug durch alle 16 Bundesländer und sammle Stempel.",
+   "illustration": "train",
+   "unlockAfter": [
+    "k1"
+   ],
+   "activities": [
+    {
+     "id": "zugreise",
+     "title": "Die große Zugreise",
+     "gameType": "journey",
+     "estimatedMinutes": 20,
+     "config": {
+      "mapId": "deutschland",
+      "stations": [
+       "DE-SH",
+       "DE-HH",
+       "DE-HB",
+       "DE-NI",
+       "DE-NW",
+       "DE-HE",
+       "DE-RP",
+       "DE-SL",
+       "DE-BW",
+       "DE-BY",
+       "DE-TH",
+       "DE-SN",
+       "DE-ST",
+       "DE-BB",
+       "DE-BE",
+       "DE-MV"
+      ],
+      "stationTemplates": [
+       "hauptstadt-auswahl",
+       "karte-land",
+       "land-aus-hauptstadt"
+      ],
+      "fields": [
+       {
+        "field": "capital",
+        "label": "Landeshauptstadt"
+       }
+      ],
+      "intro": "Steig ein! Wir fahren einmal durch ganz Deutschland. An jeder Station bekommst du einen Stempel."
+     },
+     "rewards": {
+      "items": [
+       "zug"
+      ],
+      "badges": [
+       "bundeslaender-entdecker"
+      ],
+      "certificate": false
+     },
+     "illustration": "train",
+     "subtitle": "16 Stationen – jederzeit unterbrechbar"
+    }
+   ],
+   "required": true
+  },
+  {
+   "id": "k3",
+   "title": "Puzzle und Karte",
+   "description": "Setze Deutschland zusammen und finde jedes Bundesland.",
+   "illustration": "puzzle",
+   "unlockAfter": [
+    "k2"
+   ],
+   "activities": [
+    {
+     "id": "deutschlandpuzzle",
+     "title": "Deutschlandpuzzle",
+     "gameType": "map-puzzle",
+     "estimatedMinutes": 8,
+     "config": {
+      "mapId": "deutschland",
+      "pool": {
+       "kinds": [
+        "bundesland"
+       ]
+      },
+      "objective": "lage-land"
+     },
+     "rewards": {
+      "items": [
+       "schloss"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "puzzle",
+     "subtitle": "Lege alle 16 Teile an den richtigen Platz"
+    },
+    {
+     "id": "wo-liegt-das",
+     "title": "Wo liegt das?",
+     "gameType": "map-find",
+     "estimatedMinutes": 5,
+     "config": {
+      "templates": [
+       "karte-land"
+      ],
+      "rounds": 8
+     },
+     "rewards": {
+      "items": [
+       "kompass"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "compass",
+     "subtitle": "Suchmission auf der Karte"
+    }
+   ],
+   "required": true
+  },
+  {
+   "id": "k4",
+   "title": "Hauptstadt-Express",
+   "description": "Jedes Bundesland hat eine Landeshauptstadt. Finde sie alle!",
+   "illustration": "skyscraper",
+   "unlockAfter": [
+    "k2"
+   ],
+   "activities": [
+    {
+     "id": "hauptstadt-zuordnen",
+     "title": "Hauptstädte verbinden",
+     "gameType": "matching",
+     "estimatedMinutes": 4,
+     "config": {
+      "pool": {
+       "kinds": [
+        "bundesland"
+       ]
+      },
+      "rightField": "capital",
+      "objective": "hauptstadt",
+      "count": 5,
+      "prompt": "Verbinde jedes Bundesland mit seiner Landeshauptstadt."
+     },
+     "rewards": {
+      "items": [
+       "hafen"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "harbor"
+    },
+    {
+     "id": "hauptstadt-quiz",
+     "title": "Hauptstadt-Quiz",
+     "gameType": "multiple-choice",
+     "estimatedMinutes": 5,
+     "config": {
+      "templates": [
+       "hauptstadt-auswahl",
+       "land-aus-hauptstadt"
+      ],
+      "tasks": [
+       "w-frankfurt",
+       "w-koeln",
+       "w-groesste",
+       "w-muenchen"
+      ],
+      "rounds": 10
+     },
+     "rewards": {
+      "items": [
+       "leuchtturm"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "lighthouse"
+    },
+    {
+     "id": "hauptstadt-memory",
+     "title": "Hauptstadt-Memory",
+     "gameType": "memory",
+     "estimatedMinutes": 5,
+     "config": {
+      "pool": {
+       "kinds": [
+        "bundesland"
+       ]
+      },
+      "faceA": {
+       "type": "field",
+       "field": "name"
+      },
+      "faceB": {
+       "type": "field",
+       "field": "capital"
+      },
+      "objective": "hauptstadt",
+      "pairs": 6
+     },
+     "rewards": {
+      "items": [
+       "dom"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "cathedral"
+    },
+    {
+     "id": "hauptstadt-schreiben",
+     "title": "Hauptstädte schreiben",
+     "gameType": "text-input",
+     "estimatedMinutes": 5,
+     "config": {
+      "templates": [
+       "hauptstadt-tippen"
+      ],
+      "tasks": [
+       "w-16-text"
+      ],
+      "rounds": 6
+     },
+     "rewards": {
+      "items": [
+       "buch"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "book"
+    },
+    {
+     "id": "nord-sued",
+     "title": "Von Norden nach Süden",
+     "gameType": "ordering",
+     "estimatedMinutes": 4,
+     "config": {
+      "pool": {
+       "kinds": [
+        "bundesland"
+       ]
+      },
+      "sortField": "capitalLat",
+      "labelField": "capital",
+      "direction": "desc",
+      "count": 5,
+      "minGap": 0.7,
+      "prompt": "Ordne die Landeshauptstädte von Norden nach Süden.",
+      "startLabel": "Norden",
+      "endLabel": "Süden",
+      "objective": "ordnen-nord-sued"
+     },
+     "rewards": {
+      "items": [
+       "berg"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "compass"
+    }
+   ],
+   "required": true
+  },
+  {
+   "id": "k5",
+   "title": "Postbote Deutschland",
+   "description": "Briefe und Pakete müssen ans richtige Ziel. Hilf dem Postboten!",
+   "illustration": "letter",
+   "unlockAfter": [
+    "k4"
+   ],
+   "activities": [
+    {
+     "id": "postbote",
+     "title": "Post ausliefern",
+     "gameType": "mission",
+     "estimatedMinutes": 6,
+     "config": {
+      "theme": "post",
+      "intro": "Der Postbote braucht deine Hilfe! Bringe jeden Brief und jedes Paket an das richtige Ziel.",
+      "outro": "Alle Briefe und Pakete sind angekommen. Danke!",
+      "steps": [
+       {
+        "template": "land-aus-hauptstadt-karte",
+        "entity": "DE-BY"
+       },
+       {
+        "template": "hauptstadt-auswahl",
+        "entity": "DE-HE"
+       },
+       {
+        "template": "land-aus-hauptstadt-karte",
+        "entity": "DE-SH"
+       },
+       {
+        "template": "karte-nachbar",
+        "entity": "AT"
+       }
+      ],
+      "adaptive": {
+       "templates": [
+        "land-aus-hauptstadt-karte",
+        "hauptstadt-auswahl"
+       ],
+       "count": 3
+      }
+     },
+     "rewards": {
+      "items": [
+       "brief",
+       "paket"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "parcel"
+    }
+   ],
+   "required": true
+  },
+  {
+   "id": "k6",
+   "title": "Nachbarländer-Abenteuer",
+   "description": "Der Zug verlässt Deutschland und besucht alle neun Nachbarländer.",
+   "illustration": "compass",
+   "unlockAfter": [
+    "k1"
+   ],
+   "activities": [
+    {
+     "id": "nachbar-reise",
+     "title": "Reise zu den Nachbarn",
+     "gameType": "journey",
+     "estimatedMinutes": 12,
+     "config": {
+      "mapId": "europa",
+      "stations": [
+       "DK",
+       "PL",
+       "CZ",
+       "AT",
+       "CH",
+       "FR",
+       "LU",
+       "BE",
+       "NL"
+      ],
+      "stationTemplates": [
+       "nachbar-hauptstadt",
+       "richtung-auswahl",
+       "flagge-erkennen"
+      ],
+      "fields": [
+       {
+        "field": "capital",
+        "label": "Hauptstadt"
+       },
+       {
+        "field": "language",
+        "label": "Sprache"
+       }
+      ],
+      "intro": "Jetzt geht es über die Grenze! Wir besuchen alle neun Nachbarländer Deutschlands."
+     },
+     "rewards": {
+      "items": [
+       "windmuehle"
+      ],
+      "badges": [
+       "nachbar-entdecker"
+      ],
+      "certificate": false
+     },
+     "illustration": "train"
+    },
+    {
+     "id": "nachbarn-entdecken",
+     "title": "Nachbarn erkunden",
+     "gameType": "explore",
+     "estimatedMinutes": 5,
+     "config": {
+      "pool": {
+       "kinds": [
+        "nachbarland"
+       ]
+      },
+      "mapId": "europa",
+      "showFlag": true,
+      "fields": [
+       {
+        "field": "capital",
+        "label": "Hauptstadt"
+       },
+       {
+        "field": "language",
+        "label": "Sprache"
+       },
+       {
+        "field": "direction",
+        "label": "Himmelsrichtung"
+       }
+      ]
+     },
+     "rewards": {
+      "items": [
+       "fahrrad"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "map"
+    },
+    {
+     "id": "nachbarn-finden",
+     "title": "Wo liegt das Land?",
+     "gameType": "map-find",
+     "estimatedMinutes": 5,
+     "config": {
+      "templates": [
+       "karte-nachbar",
+       "richtung-karte"
+      ],
+      "rounds": 8
+     },
+     "rewards": {
+      "items": [
+       "turm"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "tower"
+    },
+    {
+     "id": "nachbar-hauptstaedte",
+     "title": "Hauptstädte der Nachbarn",
+     "gameType": "multiple-choice",
+     "estimatedMinutes": 4,
+     "config": {
+      "templates": [
+       "nachbar-hauptstadt",
+       "nachbar-aus-hauptstadt"
+      ],
+      "rounds": 9
+     },
+     "rewards": {
+      "items": [
+       "geige"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "violin"
+    },
+    {
+     "id": "himmelsrichtungen",
+     "title": "Norden, Osten, Süden, Westen",
+     "gameType": "categorize",
+     "estimatedMinutes": 4,
+     "config": {
+      "pool": {
+       "kinds": [
+        "nachbarland"
+       ]
+      },
+      "field": "direction",
+      "categories": [
+       {
+        "value": "Norden",
+        "label": "Norden"
+       },
+       {
+        "value": "Osten",
+        "label": "Osten"
+       },
+       {
+        "value": "Süden",
+        "label": "Süden"
+       },
+       {
+        "value": "Westen",
+        "label": "Westen"
+       }
+      ],
+      "prompt": "In welcher Himmelsrichtung von Deutschland liegt das Land?",
+      "objective": "richtung",
+      "count": 9
+     },
+     "rewards": {
+      "items": [
+       "kaese"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "compass"
+    },
+    {
+     "id": "grenzt-an",
+     "title": "Nachbar oder nicht?",
+     "gameType": "multiple-choice",
+     "estimatedMinutes": 3,
+     "config": {
+      "templates": [
+       "grenze-janein"
+      ],
+      "rounds": 8
+     },
+     "rewards": {
+      "items": [
+       "bruecke"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "bridge"
+    },
+    {
+     "id": "nachbar-wissenskarten",
+     "title": "Wissenskarten",
+     "gameType": "knowledge-cards",
+     "estimatedMinutes": 4,
+     "config": {
+      "pool": {
+       "kinds": [
+        "nachbarland"
+       ]
+      },
+      "fields": [
+       {
+        "field": "capital",
+        "label": "Hauptstadt"
+       },
+       {
+        "field": "language",
+        "label": "Sprache"
+       }
+      ],
+      "includeOptional": true
+     },
+     "rewards": {
+      "items": [
+       "tulpe"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "book"
+    }
+   ],
+   "required": true
+  },
+  {
+   "id": "k7",
+   "title": "Das Flaggenlabor",
+   "description": "Lerne die Flaggen der Nachbarländer – und baue sie selbst.",
+   "illustration": "lab",
+   "unlockAfter": [
+    "k6"
+   ],
+   "activities": [
+    {
+     "id": "flaggen-memory",
+     "title": "Flaggen-Memory",
+     "gameType": "memory",
+     "estimatedMinutes": 5,
+     "config": {
+      "pool": {
+       "kinds": [
+        "nachbarland"
+       ]
+      },
+      "faceA": {
+       "type": "flag"
+      },
+      "faceB": {
+       "type": "field",
+       "field": "name"
+      },
+      "objective": "flagge",
+      "pairs": 6
+     },
+     "rewards": {
+      "items": [
+       "flagge"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "flag"
+    },
+    {
+     "id": "flaggen-bauen",
+     "title": "Flaggen bauen",
+     "gameType": "flag-builder",
+     "estimatedMinutes": 6,
+     "config": {
+      "pool": {
+       "kinds": [
+        "nachbarland"
+       ]
+      },
+      "objective": "flagge",
+      "rounds": 5
+     },
+     "rewards": {
+      "items": [
+       "labor"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "lab"
+    },
+    {
+     "id": "flaggen-quiz",
+     "title": "Flaggen erkennen",
+     "gameType": "multiple-choice",
+     "estimatedMinutes": 4,
+     "config": {
+      "templates": [
+       "flagge-erkennen",
+       "flagge-waehlen"
+      ],
+      "rounds": 9
+     },
+     "rewards": {
+      "items": [
+       "krone"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "crown"
+    },
+    {
+     "id": "flaggen-karte",
+     "title": "Flaggen auf der Karte",
+     "gameType": "map-find",
+     "estimatedMinutes": 4,
+     "config": {
+      "templates": [
+       "flagge-karte"
+      ],
+      "rounds": 6
+     },
+     "rewards": {
+      "items": [
+       "schokolade"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "map"
+    }
+   ],
+   "required": true
+  },
+  {
+   "id": "k8",
+   "title": "Der Geografie-Detektiv",
+   "description": "Lies die Hinweise und finde heraus, wer gemeint ist.",
+   "illustration": "detective",
+   "unlockAfter": [
+    "k3"
+   ],
+   "activities": [
+    {
+     "id": "detektiv",
+     "title": "Detektiv-Fälle",
+     "gameType": "riddle",
+     "estimatedMinutes": 8,
+     "config": {
+      "riddles": [
+       "r-sachsen",
+       "r-norden",
+       "r-elbe",
+       "r-wien",
+       "r-prag",
+       "r-berlin-ring",
+       "r-gross",
+       "r-klein",
+       "r-lux",
+       "r-nord-nachbar",
+       "r-wiesbaden",
+       "r-duesseldorf",
+       "r-groesstes-nachbar"
+      ],
+      "rounds": 8
+     },
+     "rewards": {
+      "items": [
+       "detektivhut",
+       "lupe"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "detective"
+    }
+   ],
+   "required": true
+  },
+  {
+   "id": "k9",
+   "title": "Die große Abschlussreise",
+   "description": "Plane eine Reise quer durch Deutschland und zu den Nachbarn. Am Ende wartet deine Entdeckerurkunde!",
+   "illustration": "certificate",
+   "unlockAfter": [
+    "k5",
+    "k7",
+    "k8"
+   ],
+   "activities": [
+    {
+     "id": "abschlussreise",
+     "title": "Die große Abschlussreise",
+     "gameType": "mission",
+     "estimatedMinutes": 10,
+     "config": {
+      "theme": "journey",
+      "intro": "Jetzt planst du selbst eine große Reise. Finde alle Ziele – du kannst alles, was du dafür brauchst!",
+      "outro": "Was für eine Reise! Du kennst dich in Deutschland und bei den Nachbarn richtig gut aus.",
+      "steps": [
+       {
+        "template": "karte-land",
+        "entity": "DE-TH"
+       },
+       {
+        "template": "hauptstadt-auswahl",
+        "entity": "DE-NI"
+       },
+       {
+        "template": "land-aus-hauptstadt-karte",
+        "entity": "DE-SN"
+       },
+       {
+        "template": "richtung-auswahl",
+        "entity": "PL"
+       },
+       {
+        "template": "karte-nachbar",
+        "entity": "CH"
+       },
+       {
+        "template": "flagge-erkennen",
+        "entity": "NL"
+       },
+       {
+        "riddle": "r-wiesbaden"
+       }
+      ],
+      "adaptive": {
+       "templates": [
+        "karte-land",
+        "hauptstadt-auswahl",
+        "nachbar-hauptstadt",
+        "flagge-erkennen",
+        "karte-nachbar"
+       ],
+       "count": 3
+      }
+     },
+     "rewards": {
+      "items": [
+       "stern"
+      ],
+      "badges": [
+       "deutschland-profi"
+      ],
+      "certificate": true
+     },
+     "illustration": "star"
+    }
+   ],
+   "required": true
+  },
+  {
+   "id": "k10",
+   "title": "Flüsse, Meere und Berge",
+   "description": "Zusatzwissen: Rhein, Elbe, Donau, Weser, Main, Nord- und Ostsee und die Alpen.",
+   "illustration": "river",
+   "required": false,
+   "unlockAfter": [
+    "k1"
+   ],
+   "activities": [
+    {
+     "id": "physisch-entdecken",
+     "title": "Flüsse und Berge erkunden",
+     "gameType": "explore",
+     "estimatedMinutes": 4,
+     "config": {
+      "pool": {
+       "kinds": [
+        "fluss",
+        "gebirge"
+       ]
+      },
+      "mapId": "deutschland"
+     },
+     "rewards": {
+      "items": [
+       "fluss"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "river"
+    },
+    {
+     "id": "physisch-finden",
+     "title": "Finde den Fluss",
+     "gameType": "map-find",
+     "estimatedMinutes": 4,
+     "config": {
+      "templates": [
+       "physisch-karte"
+      ],
+      "rounds": 6
+     },
+     "rewards": {
+      "items": [
+       "alpen"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "alps"
+    },
+    {
+     "id": "physisch-quiz",
+     "title": "Wasser-und-Berge-Quiz",
+     "gameType": "multiple-choice",
+     "estimatedMinutes": 4,
+     "config": {
+      "tasks": [
+       "p-koeln",
+       "p-hamburg",
+       "p-donau",
+       "p-bremen",
+       "p-main",
+       "p-zugspitze",
+       "p-watt",
+       "p-ostsee",
+       "z-bern",
+       "z-den-haag"
+      ],
+      "rounds": 8
+     },
+     "rewards": {
+      "items": [
+       "insel",
+       "weintraube"
+      ],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "island"
+    },
+    {
+     "id": "meere-karten",
+     "title": "Wissenskarten: Meere und Flüsse",
+     "gameType": "knowledge-cards",
+     "estimatedMinutes": 3,
+     "config": {
+      "pool": {
+       "kinds": [
+        "meer",
+        "fluss",
+        "gebirge"
+       ]
+      }
+     },
+     "rewards": {
+      "items": [],
+      "badges": [],
+      "certificate": false
+     },
+     "illustration": "sea"
+    }
+   ]
+  }
+ ],
+ "rewards": {
+  "items": [
+   {
+    "id": "landkarte",
+    "name": "Landkarte",
+    "illustration": "map",
+    "description": "Für alle, die Deutschland zum ersten Mal erkundet haben."
+   },
+   {
+    "id": "brandenburger-tor",
+    "name": "Brandenburger Tor",
+    "illustration": "gate",
+    "description": "Ein Wahrzeichen von Berlin, der Hauptstadt Deutschlands."
+   },
+   {
+    "id": "zug",
+    "name": "Entdeckerzug",
+    "illustration": "train",
+    "description": "Der kleine Zug, mit dem du durch alle Bundesländer gefahren bist."
+   },
+   {
+    "id": "schloss",
+    "name": "Schloss",
+    "illustration": "castle",
+    "description": "In Deutschland gibt es viele Schlösser und Burgen."
+   },
+   {
+    "id": "kompass",
+    "name": "Kompass",
+    "illustration": "compass",
+    "description": "Damit findest du jeden Ort auf der Karte."
+   },
+   {
+    "id": "lupe",
+    "name": "Detektiv-Lupe",
+    "illustration": "magnifier",
+    "description": "Für scharfe Augen beim Rätsellösen."
+   },
+   {
+    "id": "hafen",
+    "name": "Hafen",
+    "illustration": "harbor",
+    "description": "Wie der große Hafen von Hamburg."
+   },
+   {
+    "id": "leuchtturm",
+    "name": "Leuchtturm",
+    "illustration": "lighthouse",
+    "description": "Leuchttürme stehen an Nord- und Ostsee."
+   },
+   {
+    "id": "buch",
+    "name": "Buch",
+    "illustration": "book",
+    "description": "In Mainz wurde der Buchdruck mit beweglichen Buchstaben erfunden."
+   },
+   {
+    "id": "dom",
+    "name": "Dom",
+    "illustration": "cathedral",
+    "description": "Wie der Kölner Dom."
+   },
+   {
+    "id": "berg",
+    "name": "Berg",
+    "illustration": "mountain",
+    "description": "Wie die Zugspitze, der höchste Berg Deutschlands."
+   },
+   {
+    "id": "brief",
+    "name": "Brief",
+    "illustration": "letter",
+    "description": "Alle Briefe kamen richtig an!"
+   },
+   {
+    "id": "paket",
+    "name": "Paket",
+    "illustration": "parcel",
+    "description": "Alle Pakete sind ausgeliefert."
+   },
+   {
+    "id": "windmuehle",
+    "name": "Windmühle",
+    "illustration": "windmill",
+    "description": "Windmühlen gibt es zum Beispiel in den Niederlanden."
+   },
+   {
+    "id": "fahrrad",
+    "name": "Fahrrad",
+    "illustration": "bicycle",
+    "description": "In den Niederlanden fahren sehr viele Menschen Fahrrad."
+   },
+   {
+    "id": "turm",
+    "name": "Eiffelturm",
+    "illustration": "tower",
+    "description": "Das Wahrzeichen von Paris."
+   },
+   {
+    "id": "geige",
+    "name": "Geige",
+    "illustration": "violin",
+    "description": "Musik wie von Mozart aus Österreich."
+   },
+   {
+    "id": "kaese",
+    "name": "Käse",
+    "illustration": "cheese",
+    "description": "Die Schweiz ist für ihren Käse bekannt."
+   },
+   {
+    "id": "bruecke",
+    "name": "Brücke",
+    "illustration": "bridge",
+    "description": "Wie die Karlsbrücke in Prag."
+   },
+   {
+    "id": "tulpe",
+    "name": "Tulpe",
+    "illustration": "tulip",
+    "description": "Tulpen blühen in den Niederlanden auf riesigen Feldern."
+   },
+   {
+    "id": "flagge",
+    "name": "Flagge",
+    "illustration": "flag",
+    "description": "Für Flaggen-Kenner."
+   },
+   {
+    "id": "labor",
+    "name": "Flaggenlabor",
+    "illustration": "lab",
+    "description": "Du hast Flaggen selbst gebaut."
+   },
+   {
+    "id": "krone",
+    "name": "Krone",
+    "illustration": "crown",
+    "description": "Luxemburg wird von einem Großherzog regiert."
+   },
+   {
+    "id": "schokolade",
+    "name": "Schokolade",
+    "illustration": "chocolate",
+    "description": "Belgien ist für Schokolade bekannt."
+   },
+   {
+    "id": "detektivhut",
+    "name": "Detektivhut",
+    "illustration": "detective",
+    "description": "Für echte Geografie-Detektive."
+   },
+   {
+    "id": "stern",
+    "name": "Goldener Stern",
+    "illustration": "star",
+    "description": "Für die große Abschlussreise."
+   },
+   {
+    "id": "fluss",
+    "name": "Fluss",
+    "illustration": "river",
+    "description": "Rhein, Elbe, Donau, Weser und Main."
+   },
+   {
+    "id": "alpen",
+    "name": "Alpen",
+    "illustration": "alps",
+    "description": "Das Hochgebirge im Süden."
+   },
+   {
+    "id": "insel",
+    "name": "Insel",
+    "illustration": "island",
+    "description": "Wie Rügen, die größte Insel Deutschlands."
+   },
+   {
+    "id": "weintraube",
+    "name": "Weintraube",
+    "illustration": "grapes",
+    "description": "An Rhein und Mosel wachsen viele Weinreben."
+   }
+  ],
+  "badges": [
+   {
+    "id": "bundeslaender-entdecker",
+    "name": "Bundesländer-Entdecker",
+    "illustration": "train",
+    "description": "Alle 16 Bundesländer mit dem Zug besucht."
+   },
+   {
+    "id": "nachbar-entdecker",
+    "name": "Nachbarländer-Entdecker",
+    "illustration": "compass",
+    "description": "Alle 9 Nachbarländer besucht."
+   },
+   {
+    "id": "deutschland-profi",
+    "name": "Deutschland-Profi",
+    "illustration": "star",
+    "description": "Die große Abschlussreise geschafft."
+   }
+  ],
+  "stampKinds": [
+   "bundesland",
+   "nachbarland"
+  ],
+  "certificate": {
+   "title": "Entdeckerurkunde",
+   "text": "hat die große Deutschlandreise geschafft und kennt die Bundesländer, ihre Landeshauptstädte und die Nachbarländer Deutschlands."
+  }
+ },
+ "passport": {
+  "sections": [
+   {
+    "title": "Bundesländer",
+    "kinds": [
+     "bundesland"
+    ]
+   },
+   {
+    "title": "Nachbarländer",
+    "kinds": [
+     "nachbarland"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "bundesrat",
+   "title": "Die Länder",
+   "publisher": "Bundesrat",
+   "url": "https://www.bundesrat.de/DE/bundesrat/laender/laender-node.html"
+  },
+  {
+   "id": "destatis",
+   "title": "Bundesländer: Fläche und Bevölkerung",
+   "publisher": "Statistisches Bundesamt (Destatis)",
+   "url": "https://www.destatis.de/"
+  },
+  {
+   "id": "bpb",
+   "title": "Föderalismus in Deutschland",
+   "publisher": "Bundeszentrale für politische Bildung",
+   "url": "https://www.bpb.de/"
+  },
+  {
+   "id": "bkg",
+   "title": "Geographische Angaben zu Deutschland",
+   "publisher": "Bundesamt für Kartographie und Geodäsie",
+   "url": "https://www.bkg.bund.de/"
+  },
+  {
+   "id": "aa",
+   "title": "Länderinformationen",
+   "publisher": "Auswärtiges Amt",
+   "url": "https://www.auswaertiges-amt.de/de/service/laender"
+  },
+  {
+   "id": "eu",
+   "title": "EU-Länderprofile",
+   "publisher": "Europäische Union",
+   "url": "https://european-union.europa.eu/principles-countries-history/eu-countries_de"
+  },
+  {
+   "id": "ch-admin",
+   "title": "Die Schweiz: Sprachen und Bundesstadt",
+   "publisher": "Schweizerische Eidgenossenschaft",
+   "url": "https://www.admin.ch/"
+  },
+  {
+   "id": "nl-gov",
+   "title": "Regierung der Niederlande",
+   "publisher": "Rijksoverheid",
+   "url": "https://www.government.nl/"
+  },
+  {
+   "id": "dhm",
+   "title": "Lebendiges Museum Online",
+   "publisher": "Deutsches Historisches Museum",
+   "url": "https://www.dhm.de/lemo/"
+  },
+  {
+   "id": "naturalearth",
+   "title": "Natural Earth – Kartendaten",
+   "publisher": "Natural Earth",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain"
+  }
+ ],
+ "license": {
+  "content": "CC BY 4.0 – LERNIVERSUM",
+  "maps": "Natural Earth, Public Domain",
+  "author": "LERNIVERSUM-Projekt"
+ }
+}
