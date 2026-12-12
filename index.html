@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lernwelt</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦉</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="kopf">
+    <a href="#/" class="logo" aria-label="Zur Startseite"><span class="logo-eule">🦉</span> Lernwelt</a>
+    <div class="kopf-rechts">
+      <span id="sterne-gesamt" class="sterne-gesamt" title="Alle gesammelten Sterne">⭐ 0</span>
+      <button id="ton-knopf" class="rund-knopf" title="Ton an/aus" aria-label="Ton an oder aus">🔊</button>
+      <button id="name-knopf" class="name-knopf" title="Namen ändern"></button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <div id="konfetti" aria-hidden="true"></div>
+
+  <!-- Kern -->
+  <script src="js/lernwelt.js"></script>
+  <!-- Spielarten -->
+  <script src="js/spiele/karte.js"></script>
+  <script src="js/spiele/entdecken.js"></script>
+  <script src="js/spiele/kartenquiz.js"></script>
+  <script src="js/spiele/quiz.js"></script>
+  <script src="js/spiele/memory.js"></script>
+  <!-- Liste der Themen (lädt die Themen-Dateien) -->
+  <script src="themen/themen.js"></script>
+  <script src="js/start.js"></script>
+</body>
+</html>
