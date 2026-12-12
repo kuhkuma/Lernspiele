@@ -1,0 +1,9 @@
+{
+  // Alternative zu wrangler.jsonc: Build ist in ein Worker-Skript eingebettet (scripts/build-worker.mjs).
+  // Kostenloser Workers-Tarif, kein Speicher, keine Bindings, keine Server-Logik außer Dateiauslieferung.
+  "name": "lerniversum",
+  "main": ".worker/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false
+}

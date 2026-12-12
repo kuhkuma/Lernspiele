@@ -14,7 +14,8 @@
     "test:e2e": "playwright test --trace off",
     "modules:export": "node scripts/export-modules.mjs",
     "maps:build": "python3 scripts/build_maps.py",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler deploy",
+    "deploy:embedded": "npm run build && node scripts/build-worker.mjs && wrangler deploy -c wrangler.embedded.jsonc"
   },
   "dependencies": {
     "@fontsource-variable/fredoka": "^5.3.1",
