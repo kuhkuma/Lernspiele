@@ -6,7 +6,7 @@ ein neues Thema braucht **nur Inhalte**, keinen neuen Code.
 
 ## Schritte
 
-1. Ordner `themen/<id>/` anlegen (id: kleingeschrieben, ohne Umlaute/Leerzeichen, z. B. `planeten`).
+1. Ordner `themen/<id>/` anlegen (id: nur kleine Buchstaben a–z und Ziffern, ohne Bindestrich/Umlaute/Leerzeichen, z. B. `planeten`).
 2. Datei `themen/<id>/thema.js` nach dem Muster unten schreiben.
 3. Die id in `themen/themen.js` in die Liste eintragen.
 4. Testen: `index.html` im Browser öffnen, jedes Spiel einmal anspielen.

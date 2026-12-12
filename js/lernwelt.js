@@ -202,7 +202,7 @@
         rekord && sterne > 0 ? el("p", { class: "rekord" }, "Neuer Rekord!") : null,
         el("div", { class: "knopf-reihe" },
           el("button", { class: "knopf gross", onclick: nochmal }, "🔁 Nochmal spielen"),
-          el("a", { class: "knopf gross zweit", href: "#/thema/" + thema.id }, "⬅ Zurück zum Thema")
+          el("a", { class: "knopf gross zweit", href: "#thema-" + thema.id }, "⬅ Zurück zum Thema")
         )
       )
     );

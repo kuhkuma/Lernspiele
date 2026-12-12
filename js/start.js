@@ -13,9 +13,24 @@
     Lernwelt.zeigeSterneGesamt();
   }
   tonKnopf.onclick = () => { Lernwelt.tonUmschalten(); kopfAktualisieren(); Lernwelt.ton.klick(); };
+  // Eigener Dialog statt prompt() (prompt ist in manchen Umgebungen gesperrt)
   nameKnopf.onclick = () => {
-    const n = prompt("Wie heißt du?", daten.spieler || "");
-    if (n !== null) { daten.spieler = n.trim().slice(0, 20); Lernwelt.speichern(); kopfAktualisieren(); seiteZeigen(); }
+    if (document.querySelector(".dialog-hintergrund")) return;
+    const eingabe = el("input", { type: "text", maxlength: 20, value: daten.spieler || "", "aria-label": "Dein Name" });
+    const schliessen = () => hg.remove();
+    const form = el("form", { class: "dialog karte-box", role: "dialog", "aria-label": "Name ändern" },
+      el("h2", {}, "Wie heißt du?"), eingabe,
+      el("div", { class: "knopf-reihe" },
+        el("button", { class: "knopf", type: "submit" }, "Speichern"),
+        el("button", { class: "knopf zweit", type: "button", onclick: schliessen }, "Abbrechen")));
+    form.onsubmit = e => {
+      e.preventDefault();
+      daten.spieler = eingabe.value.trim().slice(0, 20);
+      Lernwelt.speichern(); kopfAktualisieren(); schliessen(); seiteZeigen();
+    };
+    const hg = el("div", { class: "dialog-hintergrund", onclick: e => { if (e.target === hg) schliessen(); } }, form);
+    document.body.appendChild(hg);
+    eingabe.focus(); eingabe.select();
   };
 
   // ---------- Startseite ----------
@@ -24,7 +39,7 @@
     const kacheln = Lernwelt.themenListe.map(id => Lernwelt.themen[id]).filter(Boolean).map(t => {
       const sterne = t.spiele.reduce((s, _, i) => s + Lernwelt.ergebnis(t.id, i).sterne, 0);
       const max = t.spiele.length * 3;
-      return el("a", { class: "thema-kachel", href: "#/thema/" + t.id, style: "--farbe:" + (t.farbe || "#4f7cff") },
+      return el("a", { class: "thema-kachel", href: "#thema-" + t.id, style: "--farbe:" + (t.farbe || "#4f7cff") },
         el("span", { class: "thema-emoji" }, t.emoji || "📚"),
         el("span", { class: "thema-titel" }, t.titel),
         el("span", { class: "thema-text" }, t.beschreibung || ""),
@@ -32,7 +47,7 @@
           el("span", { class: "mini-balken" }, el("span", { style: "width:" + Math.round((sterne / max) * 100) + "%" })),
           "⭐ " + sterne + " / " + max));
     });
-    kacheln.push(el("a", { class: "thema-kachel neu", href: "#/neues-thema" },
+    kacheln.push(el("a", { class: "thema-kachel neu", href: "#neues-thema" },
       el("span", { class: "thema-emoji" }, "✨"),
       el("span", { class: "thema-titel" }, "Neues Thema"),
       el("span", { class: "thema-text" }, "Was möchtest du als Nächstes lernen? Wünsch dir ein Thema!")));
@@ -64,7 +79,7 @@
     const karten = thema.spiele.map((s, i) => {
       const art = Lernwelt.spielarten[s.typ];
       const erg = Lernwelt.ergebnis(thema.id, i);
-      return el("a", { class: "spiel-kachel", href: "#/thema/" + thema.id + "/" + i },
+      return el("a", { class: "spiel-kachel", href: "#thema-" + thema.id + "-spiel-" + i },
         el("span", { class: "spiel-symbol" }, s.symbol || (art ? art.symbol : "🎲")),
         el("span", { class: "spiel-infos" },
           el("span", { class: "spiel-titel" }, s.titel),
@@ -84,7 +99,7 @@
       aktuell.karten.push(karten[i]);
     });
     app.replaceChildren(
-      el("a", { class: "zurueck", href: "#/" }, "⬅ Alle Themen"),
+      el("a", { class: "zurueck", href: "#start" }, "⬅ Alle Themen"),
       el("section", { class: "thema-kopf", style: "--farbe:" + (thema.farbe || "#4f7cff") },
         el("span", { class: "thema-emoji gross" }, thema.emoji || "📚"),
         el("div", {}, el("h1", {}, thema.titel), el("p", {}, thema.beschreibung || ""))),
@@ -99,7 +114,7 @@
     const spiel = thema.spiele[nr];
     const art = spiel && Lernwelt.spielarten[spiel.typ];
     const bereich = el("div", { class: "spiel-bereich" });
-    app.replaceChildren(el("a", { class: "zurueck", href: "#/thema/" + thema.id }, "⬅ " + thema.titel), bereich);
+    app.replaceChildren(el("a", { class: "zurueck", href: "#thema-" + thema.id }, "⬅ " + thema.titel), bereich);
     if (!art) { bereich.append(el("p", {}, "Dieses Spiel gibt es (noch) nicht.")); return; }
     art.starten(bereich, spiel, thema, nr);
   }
@@ -139,7 +154,7 @@
       Lernwelt.ton.richtig();
     };
     app.replaceChildren(
-      el("a", { class: "zurueck", href: "#/" }, "⬅ Alle Themen"),
+      el("a", { class: "zurueck", href: "#start" }, "⬅ Alle Themen"),
       el("section", { class: "karte-box neues-thema" },
         el("h1", {}, "✨ Neues Thema wünschen"),
         el("p", {}, "Was möchtest du lernen? Schreib ein Thema auf. Ein Erwachsener gibt den Wunsch dann an Claude weiter, und Claude baut daraus neue Spiele."),
@@ -152,15 +167,17 @@
   // ---------- Router ----------
   async function seiteZeigen() {
     if ("speechSynthesis" in window) speechSynthesis.cancel();
-    const teile = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+    // Adressen: #start, #neues-thema, #thema-<id>, #thema-<id>-spiel-<nr>
+    const hash = location.hash.replace(/^#/, "");
+    const treffer = hash.match(/^thema-([a-z0-9]+)(?:-spiel-(\d+))?$/);
     window.scrollTo(0, 0);
     try {
-      if (teile[0] === "thema" && Lernwelt.themen[teile[1]]) {
-        const thema = Lernwelt.themen[teile[1]];
+      if (treffer && Lernwelt.themen[treffer[1]]) {
+        const thema = Lernwelt.themen[treffer[1]];
         document.title = thema.titel + " – Lernwelt";
-        if (teile[2] !== undefined) await spielseite(thema, Number(teile[2]));
+        if (treffer[2] !== undefined) await spielseite(thema, Number(treffer[2]));
         else await themenseite(thema);
-      } else if (teile[0] === "neues-thema") {
+      } else if (hash === "neues-thema") {
         document.title = "Neues Thema – Lernwelt";
         neuesThema();
       } else {
@@ -169,7 +186,7 @@
       }
     } catch (fehler) {
       console.error(fehler);
-      app.replaceChildren(el("div", { class: "karte-box" }, el("h2", {}, "Hoppla! 🙈"), el("p", {}, "Da ist etwas schiefgegangen: " + fehler.message), el("a", { class: "knopf", href: "#/" }, "Zur Startseite")));
+      app.replaceChildren(el("div", { class: "karte-box" }, el("h2", {}, "Hoppla! 🙈"), el("p", {}, "Da ist etwas schiefgegangen: " + fehler.message), el("a", { class: "knopf", href: "#start" }, "Zur Startseite")));
     }
     app.focus({ preventScroll: true });
   }

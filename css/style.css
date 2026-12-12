@@ -235,6 +235,11 @@ textarea { width: 100%; resize: vertical; font-size: .95rem; margin: 6px 0 10px;
 .wunsch-liste { list-style: none; padding: 0; }
 .wunsch-liste li { padding: 8px 12px; background: #f7f8fd; border-radius: 12px; margin-bottom: 6px; font-weight: 700; }
 
+/* ---------- Dialog ---------- */
+.dialog-hintergrund { position: fixed; inset: 0; background: rgba(43, 45, 66, .45); display: grid; place-items: center; z-index: 40; padding: 16px; }
+.dialog { width: min(420px, 100%); text-align: center; animation: erscheinen .25s; }
+.dialog input { width: 100%; font-size: 1.2rem; }
+
 /* ---------- Konfetti ---------- */
 #konfetti { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 50; }
 #konfetti i { position: absolute; top: -20px; width: 10px; height: 16px; border-radius: 3px; animation: fallen linear forwards; }
