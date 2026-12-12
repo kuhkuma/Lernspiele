@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { BUILTIN_MODULES, BUILTIN_RAW } from "../modules/registry";
+import { BUILTIN_MODULES, BUILTIN_RAW, SAMPLE_RAW } from "../modules/registry";
 import { validateModule } from "../engine/validation";
 import { createRuntime } from "../engine/runtime";
 
@@ -100,9 +100,9 @@ describe("Deutschland-Modul: Pflichtinhalte", () => {
 });
 
 describe("Mathematik-Referenzmodul", () => {
-  const math = BUILTIN_MODULES.find((m) => m.id === "einmaleins-schatz")!;
+  const math = validateModule(SAMPLE_RAW[0]).module!;
   it("ist gültig", () => {
-    const res = validateModule(BUILTIN_RAW[1]);
+    const res = validateModule(SAMPLE_RAW[0]);
     expect(res.errors).toEqual([]);
   });
   it("hat mindestens zwei Kapitel und drei verschiedene Spielarten", () => {

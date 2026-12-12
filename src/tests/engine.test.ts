@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { BUILTIN_MODULES, BUILTIN_RAW } from "../modules/registry";
+import { BUILTIN_MODULES, SAMPLE_RAW } from "../modules/registry";
 import { createRuntime, fill } from "../engine/runtime";
 import { createRng } from "../engine/random";
 import { taskFromTemplate, taskFromRiddle, type ChoiceTask, type MapTask } from "../engine/tasks";
@@ -223,7 +223,7 @@ describe("Belohnungen und Fortschritt", () => {
 });
 
 describe("Modulvalidierung lehnt fehlerhafte Module ab", () => {
-  const base = () => JSON.parse(JSON.stringify(BUILTIN_RAW[1])) as Record<string, any>;
+  const base = () => JSON.parse(JSON.stringify(SAMPLE_RAW[0])) as Record<string, any>;
   const msgs = (m: unknown) => validateModule(m).errors.map((e) => e.message).join("\n");
 
   it("kein JSON", () => expect(validateModuleText("{kaputt").ok).toBe(false));
@@ -286,5 +286,84 @@ describe("Modulvalidierung lehnt fehlerhafte Module ab", () => {
     const m = base();
     m.chapters[1].unlockAfter = ["zzz"];
     expect(msgs(m)).toMatch(/Kapitel "zzz"/);
+  });
+});
+
+import { activityTasks, starsFor } from "../engine/activity";
+import { createRng as rngFor } from "../engine/random";
+
+describe("Aufgabenauswahl für Aktivitäten", () => {
+  const de = createRuntime(BUILTIN_MODULES[0]!);
+  it("liefert die gewünschte Rundenzahl ohne direkte Wiederholung desselben Objekts", () => {
+    for (let seed = 1; seed < 20; seed++) {
+      const tasks = activityTasks(de, {}, { templates: ["hauptstadt-auswahl", "land-aus-hauptstadt"], tasks: ["w-frankfurt"], rounds: 10, difficulty: "auto", rng: rngFor(seed), now: 0 });
+      expect(tasks).toHaveLength(10);
+      for (let i = 1; i < tasks.length; i++) {
+        if (tasks[i]!.entityId) expect(tasks[i]!.entityId).not.toBe(tasks[i - 1]!.entityId);
+      }
+      expect(new Set(tasks.map((t) => t.id)).size).toBe(10);
+    }
+  });
+  it("mischt verschiedene Vorlagen", () => {
+    const tasks = activityTasks(de, {}, { templates: ["karte-nachbar", "richtung-karte"], rounds: 8, difficulty: "auto", rng: rngFor(3), now: 0 });
+    const kinds = new Set(tasks.map((t) => t.id.split(":")[0]));
+    expect(kinds.size).toBe(2);
+    expect(tasks.every((t) => t.kind === "map")).toBe(true);
+  });
+  it("bevorzugt schwache Lernziele vor sicheren", () => {
+    const now = 100 * DAY;
+    const strong = { attempts: 6, independent: 6, assisted: 0, wrong: 0, box: 5, due: now + 20 * DAY, mechanics: ["choice", "map"], history: [2, 2, 2] };
+    const weak = { attempts: 3, independent: 0, assisted: 0, wrong: 3, box: 0, due: now - 1, mechanics: [], history: [0, 0, 0] };
+    const progress: Record<string, typeof strong> = {};
+    for (const e of de.entitiesOfPool({ kinds: ["bundesland"] })) progress[`hauptstadt:${e.id}`] = strong;
+    progress["hauptstadt:DE-SL"] = weak;
+    let first = 0;
+    for (let seed = 1; seed <= 10; seed++) {
+      const t = activityTasks(de, progress, { templates: ["hauptstadt-auswahl"], rounds: 4, difficulty: "auto", rng: rngFor(seed), now });
+      if (t[0]!.objectiveId === "hauptstadt:DE-SL") first++;
+    }
+    expect(first).toBe(10);
+  });
+  it("Sterne", () => {
+    expect(starsFor(8, 10)).toBe(3);
+    expect(starsFor(5, 10)).toBe(2);
+    expect(starsFor(1, 10)).toBe(1);
+  });
+});
+
+import { pickEntities } from "../engine/activity";
+describe("Objektauswahl für Paarspiele", () => {
+  it("liefert eindeutige Feldwerte", () => {
+    const de = createRuntime(BUILTIN_MODULES[0]!);
+    for (let seed = 1; seed < 15; seed++) {
+      const es = pickEntities(de, { kinds: ["nachbarland"] }, "lage-nachbar", 4, {}, rngFor(seed), 0, "direction");
+      const dirs = es.map((e) => e.attributes["direction"]);
+      expect(new Set(dirs).size).toBe(dirs.length);
+    }
+    const st = pickEntities(de, { kinds: ["bundesland"] }, "hauptstadt", 6, {}, rngFor(2), 0, "capital");
+    expect(st).toHaveLength(6);
+  });
+});
+
+import { GAME_TYPES } from "../games/definitions";
+describe("Spielarten-Registry", () => {
+  it("jede definierte Spielart hat eine Beispielkonfiguration, die ihr Schema erfüllt", () => {
+    for (const g of GAME_TYPES) expect(g.configSchema.safeParse(g.example).success, g.type).toBe(true);
+  });
+});
+
+import { placeLabels } from "../components/MapView";
+describe("Kartenbeschriftung", () => {
+  it("überlappende und doppelte Beschriftungen werden ausgelassen", () => {
+    const out = placeLabels(
+      [
+        { key: "a", x: 100, y: 100, text: "Brandenburg", size: 13 },
+        { key: "b", x: 105, y: 102, text: "Berlin", size: 13 },
+        { key: "c", x: 300, y: 300, text: "Hamburg", size: 13 },
+        { key: "d", x: 300, y: 290, text: "Hamburg", size: 12 },
+      ],
+      1,
+    );
+    expect(out.map((l) => l.key)).toEqual(["a", "c"]);
   });
 });

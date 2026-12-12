@@ -210,6 +210,10 @@ def main():
               "regions": regs, "background": bg, "lines": riv2, "areas": [a for a in areas2 if a["kind"] == "mountains"],
               "seaLabels": [{"name": "Nordsee", "lat": 55.6, "lon": 3.4}, {"name": "Ostsee", "lat": 55.3, "lon": 16.2}]}
 
+    # Beschriftungspunkte, die sonst mit kleinen Nachbargebieten kollidieren (Brandenburg umschließt Berlin)
+    for r in germany["regions"]:
+        if r["id"] == "DE-BB":
+            r["labelPoint"] = [478.0, 300.0]
     json.dump({"source": "Natural Earth (Public Domain), vereinfacht mit scripts/build_maps.py", "maps": [germany, europe]},
               sys.stdout, ensure_ascii=False, separators=(",", ":"))
 

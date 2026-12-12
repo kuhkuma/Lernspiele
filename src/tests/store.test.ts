@@ -1,7 +1,7 @@
 import "fake-indexeddb/auto";
 import { beforeEach, describe, expect, it } from "vitest";
 import { availableModules, flushSave, getRuntime, useStore } from "../platform/store";
-import { BUILTIN_RAW, BUILTIN_MODULES } from "../modules/registry";
+import { BUILTIN_RAW, BUILTIN_MODULES, SAMPLE_RAW } from "../modules/registry";
 import { validateModule } from "../engine/validation";
 import { parseSave, migrate, SAVE_VERSION } from "../storage/saveFormat";
 import { scheduleTasks } from "../engine/adaptive/scheduler";
@@ -16,7 +16,7 @@ beforeEach(async () => {
 });
 
 function mathModule() {
-  const m = JSON.parse(JSON.stringify(BUILTIN_RAW[1]));
+  const m = JSON.parse(JSON.stringify(SAMPLE_RAW[0]));
   m.id = "einmaleins-kopie";
   m.title = "Importiertes Einmaleins";
   return m;
@@ -103,11 +103,16 @@ describe("Speicherung und Wiederaufnahme", () => {
 });
 
 describe("Lernmodul-Import mit Elternfreigabe", () => {
+  it("das Beispielmodul wird nach dem Zurücksetzen über die Import-Pipeline freigegeben installiert", () => {
+    const sample = S().importedModules.find((m) => m.module.id === "einmaleins-schatz");
+    expect(sample?.status).toBe("approved");
+    expect(availableModules().map((m) => m.id)).toContain("einmaleins-schatz");
+  });
   it("gültiges Modul wird erst nach Freigabe spielbar", () => {
     const res = validateModule(mathModule());
     expect(res.ok).toBe(true);
     S().importModule(res.module!);
-    expect(S().importedModules[0]!.status).toBe("valid");
+    expect(S().importedModules.find((m) => m.module.id === "einmaleins-kopie")!.status).toBe("valid");
     expect(availableModules().some((m) => m.id === "einmaleins-kopie")).toBe(false);
     S().approveModule("einmaleins-kopie");
     expect(availableModules().some((m) => m.id === "einmaleins-kopie")).toBe(true);
@@ -122,7 +127,7 @@ describe("Lernmodul-Import mit Elternfreigabe", () => {
   });
 
   it("eingebaute Module können nicht überschrieben werden", () => {
-    const res = validateModule(BUILTIN_RAW[1]);
+    const res = validateModule(BUILTIN_RAW[0]);
     expect(() => S().importModule(res.module!)).toThrow(/eingebauten Modul/);
   });
 

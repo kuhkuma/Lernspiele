@@ -7,7 +7,8 @@ import type { Outcome } from "../engine/assessment/evaluate";
 import { applyOutcome, markSeen } from "../engine/adaptive/mastery";
 import { grantActivityRewards, grantStamp, noGain, type RewardGain } from "../engine/rewards/rewards";
 import { createRuntime, type ModuleRuntime } from "../engine/runtime";
-import { BUILTIN_IDS, BUILTIN_MODULES } from "../modules/registry";
+import { BUILTIN_IDS, BUILTIN_MODULES, SAMPLE_RAW } from "../modules/registry";
+import { validateModule } from "../engine/validation";
 import type { LearningModule } from "../schemas/module";
 import { idbClear, idbGet, idbSet } from "../storage/idb";
 import { exportFile, parseSave, serializeState } from "../storage/saveFormat";
@@ -35,7 +36,7 @@ export interface Store extends AppState {
   updateProfile(id: string, patch: Partial<Pick<Profile, "name" | "avatar" | "grade" | "ageGroup">>): void;
   deleteProfile(id: string): void;
   setActiveProfile(id: string | null): void;
-  updateSettings(patch: Partial<Settings>): void;
+  updateSettings(patch: Partial<Settings>, profileId?: string): void;
   // Lernen
   recordOutcome(moduleId: string, o: Outcome): void;
   markSeen(moduleId: string, objectiveIds: string[]): void;
@@ -46,8 +47,8 @@ export interface Store extends AppState {
   addTime(seconds: number): void;
   countMission(): void;
   placeInHut(slot: number, itemKey: string | null): void;
-  addCustomMission(m: Omit<CustomMission, "id" | "createdAt">): void;
-  removeCustomMission(id: string): void;
+  addCustomMission(m: Omit<CustomMission, "id" | "createdAt">, profileId?: string): void;
+  removeCustomMission(id: string, profileId?: string): void;
   // Module
   importModule(m: LearningModule): void;
   approveModule(id: string): void;
@@ -91,10 +92,11 @@ export function newProfile(p: Pick<Profile, "name" | "avatar" | "grade" | "ageGr
 
 export const useStore = create<Store>((set, get) => {
   /** Ändert das aktive Profil unveränderlich. */
-  const updateActive = (fn: (p: Profile) => Profile) => {
+  const updateActive = (fn: (p: Profile) => Profile, profileId?: string) => {
     const { activeProfileId, profiles } = get();
-    if (!activeProfileId) return;
-    set({ profiles: profiles.map((p) => (p.id === activeProfileId ? fn(p) : p)) });
+    const id = profileId ?? activeProfileId;
+    if (!id) return;
+    set({ profiles: profiles.map((p) => (p.id === id ? fn(p) : p)) });
   };
   const withModule = (p: Profile, moduleId: string, fn: (mp: ModuleProgress) => ModuleProgress): Profile => ({
     ...p,
@@ -125,7 +127,8 @@ export const useStore = create<Store>((set, get) => {
       } catch (e) {
         console.warn("Spielstand konnte nicht geladen werden", e);
       }
-      set({ loaded: true });
+      // Erster Start: Beispielmodule über die normale Import-Pipeline installieren und freigeben
+      set({ importedModules: sampleModules(), loaded: true });
     },
 
     createProfile(p) {
@@ -143,8 +146,8 @@ export const useStore = create<Store>((set, get) => {
     setActiveProfile(id) {
       set({ activeProfileId: id });
     },
-    updateSettings(patch) {
-      updateActive((p) => ({ ...p, settings: { ...p.settings, ...patch } }));
+    updateSettings(patch, profileId) {
+      updateActive((p) => ({ ...p, settings: { ...p.settings, ...patch } }), profileId);
     },
 
     recordOutcome(moduleId, o) {
@@ -220,11 +223,11 @@ export const useStore = create<Store>((set, get) => {
         return { ...p, hut };
       });
     },
-    addCustomMission(m) {
-      updateActive((p) => ({ ...p, customMissions: [...p.customMissions, { ...m, id: uid(), createdAt: Date.now() }] }));
+    addCustomMission(m, profileId) {
+      updateActive((p) => ({ ...p, customMissions: [...p.customMissions, { ...m, id: uid(), createdAt: Date.now() }] }), profileId);
     },
-    removeCustomMission(id) {
-      updateActive((p) => ({ ...p, customMissions: p.customMissions.filter((m) => m.id !== id) }));
+    removeCustomMission(id, profileId) {
+      updateActive((p) => ({ ...p, customMissions: p.customMissions.filter((m) => m.id !== id) }), profileId);
     },
 
     importModule(m) {
@@ -265,10 +268,19 @@ export const useStore = create<Store>((set, get) => {
     },
     async resetAll() {
       await idbClear();
-      set({ profiles: [], activeProfileId: null, importedModules: [], parentPin: null });
+      set({ profiles: [], activeProfileId: null, importedModules: sampleModules(), parentPin: null });
     },
   };
 });
+
+/** Beispielmodule validieren und als "vom LERNIVERSUM-Team geprüft" freigeben. */
+export function sampleModules(): AppState["importedModules"] {
+  const now = Date.now();
+  return SAMPLE_RAW.flatMap((raw) => {
+    const res = validateModule(raw);
+    return res.module ? [{ module: res.module, status: "approved" as const, importedAt: now, approvedAt: now }] : [];
+  });
+}
 
 // ---------- Speichern (entprellt) ----------
 let saveTimer: ReturnType<typeof setTimeout> | undefined;
