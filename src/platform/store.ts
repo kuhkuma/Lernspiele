@@ -292,7 +292,9 @@ export function flushSave(): Promise<void> {
 useStore.subscribe((s, prev) => {
   if (!s.loaded || (s.profiles === prev.profiles && s.importedModules === prev.importedModules && s.activeProfileId === prev.activeProfileId && s.parentPin === prev.parentPin)) return;
   clearTimeout(saveTimer);
-  saveTimer = setTimeout(() => void flushSave(), 250);
+  // Wichtige Änderungen (Profile anlegen/löschen, PIN, Module, Import) sofort sichern, Lernfortschritt kurz gebündelt
+  const critical = s.profiles.length !== prev.profiles.length || s.parentPin !== prev.parentPin || s.importedModules !== prev.importedModules;
+  saveTimer = setTimeout(() => void flushSave(), critical ? 0 : 120);
 });
 if (typeof window !== "undefined") {
   window.addEventListener("pagehide", () => void flushSave());

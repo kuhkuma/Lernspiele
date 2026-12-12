@@ -92,9 +92,9 @@ export function projector(map: MapAsset) {
   return (lat: number, lon: number): [number, number] => [(lon - p.lon0) * p.kx, (p.lat0 - lat) * p.ky];
 }
 
-function fitBox(target: Box, full: Box, aspect: number, minFrac = 0.3): Box {
+function fitBox(target: Box, full: Box, aspect: number, minFrac = 0.3, padFrac = 0.25): Box {
   let [x, y, w, h] = target;
-  const pad = Math.max(w, h) * 0.25 + 10;
+  const pad = Math.max(w, h) * padFrac + 10;
   x -= pad;
   y -= pad;
   w += 2 * pad;
@@ -116,13 +116,13 @@ function fitBox(target: Box, full: Box, aspect: number, minFrac = 0.3): Box {
 
 function clampBox(b: Box, full: Box): Box {
   let [x, y, w, h] = b;
-  const maxW = full[2] * 1.15;
-  if (w > maxW) {
-    const f = maxW / w;
-    x += (w - maxW) / 2;
-    y += (h - h * f) / 2;
-    w = maxW;
-    h *= f;
+  // Herauszoomen nur so weit, bis die Karte in einer Richtung ganz zu sehen ist (nie in beiden zu klein)
+  const f0 = Math.max((full[2] * 1.15) / w, (full[3] * 1.15) / h);
+  if (f0 < 1) {
+    x += (w - w * f0) / 2;
+    y += (h - h * f0) / 2;
+    w *= f0;
+    h *= f0;
   }
   const minW = full[2] * 0.08;
   if (w < minW) {
@@ -134,8 +134,9 @@ function clampBox(b: Box, full: Box): Box {
   }
   const mx = full[2] * 0.25;
   const my = full[3] * 0.25;
-  x = Math.min(Math.max(x, full[0] - mx), full[0] + full[2] + mx - w);
-  y = Math.min(Math.max(y, full[1] - my), full[1] + full[3] + my - h);
+  // Ist der Ausschnitt breiter/höher als die Karte samt Rand, wird er mittig ausgerichtet
+  x = w > full[2] + 2 * mx ? full[0] + (full[2] - w) / 2 : Math.min(Math.max(x, full[0] - mx), full[0] + full[2] + mx - w);
+  y = h > full[3] + 2 * my ? full[1] + (full[3] - h) / 2 : Math.min(Math.max(y, full[1] - my), full[1] + full[3] + my - h);
   return [x, y, w, h];
 }
 
@@ -184,7 +185,7 @@ export function MapView(props: MapViewProps) {
   }, []);
 
   const aspect = size[0] / Math.max(1, size[1]);
-  const homeBox = useMemo(() => fitBox([full[0] + 10, full[1] + 10, full[2] - 20, full[3] - 20], full, aspect, 0.9), [full, aspect]);
+  const homeBox = useMemo(() => fitBox([full[0] + 10, full[1] + 10, full[2] - 20, full[3] - 20], full, aspect, 0.9, 0), [full, aspect]);
 
   const animateTo = useCallback((target: Box) => {
     if (anim.current) cancelAnimationFrame(anim.current);

@@ -221,11 +221,11 @@ function Overview({ profile }: { profile: Profile }) {
         <div className="bars" role="img" aria-label="Lernzeit pro Tag in Minuten">
           {days.map((d) => {
             const sec = sessions.get(d)?.seconds ?? 0;
-            return <div key={d} style={{ height: `${(100 * sec) / maxSec}%` }} title={`${d}: ${formatMinutes(sec)}`} />;
+            return <div key={d} style={{ height: `${(100 * sec) / maxSec}%` }} title={`${deDate(d)}: ${formatMinutes(sec)}`} />;
           })}
         </div>
         <div className="row row-between small muted">
-          <span>{days[0]}</span>
+          <span>{deDate(days[0] ?? "")}</span>
           <span>heute</span>
         </div>
       </section>
@@ -571,4 +571,10 @@ function DataTab() {
       )}
     </div>
   );
+}
+
+/** "2026-11-29" → "29.11." */
+function deDate(iso: string): string {
+  const [, m, d] = iso.split("-");
+  return m && d ? `${d}.${m}.` : iso;
 }

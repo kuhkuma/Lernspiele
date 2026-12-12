@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { createProfile, exportSave, importSave, solveTask, unlockAll, unlockParent } from "./helpers";
+import { createProfile, exportSave, importSave, settle, solveTask, unlockAll, unlockParent } from "./helpers";
 import { EXAMPLE_MODULE } from "../src/features/studio/promptGenerator";
 import germany from "../src/modules/germany/content.json" with { type: "json" };
 
@@ -23,6 +23,7 @@ test("Navigation, Profil und Speichern über Neuladen", async ({ page }) => {
   await createProfile(page, "Mira");
   await page.locator("[data-world='deutschland']").click();
   await expect(page.getByRole("heading", { name: "Die große Deutschlandreise" }).first()).toBeVisible();
+  await settle(page);
   await page.reload();
   await expect(page.getByRole("heading", { name: "Die große Deutschlandreise" }).first()).toBeVisible();
   await page.goto("./");
@@ -81,6 +82,7 @@ test("Entdeckerzug: Stationen, Stempel und Fortsetzen nach Neuladen", async ({ p
     await expect(page.getByText(/Stempel/).first()).toBeVisible();
     await page.getByRole("button", { name: /Weiterfahren/ }).click();
   }
+  await settle(page);
   await page.reload();
   await expect(page.getByText("Station 3 von 16")).toBeVisible();
   await page.goto("./#/pass");
@@ -113,6 +115,7 @@ test("Puzzle per Ziehen mit Magnet", async ({ page }) => {
   await page.goto("./#/spiel/deutschland/deutschlandpuzzle");
   const piece = page.locator("[data-piece='DE-BY']");
   const slot = page.locator("path[data-slot='DE-BY']");
+  await piece.scrollIntoViewIfNeeded();
   const from = (await piece.boundingBox())!;
   const to = (await slot.boundingBox())!;
   await page.mouse.move(from.x + from.width / 2, from.y + from.height / 2);
@@ -165,6 +168,7 @@ test("Postbote und Abschlussreise mit Urkunde", async ({ page }) => {
   for (const id of ["postbote", "abschlussreise"]) {
     await page.goto(`./#/spiel/deutschland/${id}`);
     await page.getByRole("button", { name: "Mission starten →" }).click();
+    await expect(page.locator("[data-task]")).toBeVisible();
     while (await page.locator("[data-task]").count()) await solveTask(page);
     await page.getByRole("button", { name: /Belohnung abholen/ }).click();
     await expectResult(page);
@@ -240,6 +244,7 @@ test("Mathe-Modul nutzt dieselbe Architektur", async ({ page }) => {
 test("Kurze Mission und Wiederholung", async ({ page }) => {
   await createProfile(page);
   await page.getByTestId("daily").click();
+  await expect(page.locator("[data-task]")).toBeVisible();
   while (await page.locator("[data-task]").count()) await solveTask(page);
   await expect(page.getByTestId("practice-done")).toBeVisible();
 });
@@ -257,9 +262,10 @@ test("Elternbereich: PIN, Übungsauftrag, Export/Import", async ({ page }) => {
   await expect(page.getByText(/Übung: Landeshauptstädte/)).toBeVisible();
   const save = await exportSave(page);
   expect(save.format).toBe("lerniversum-save");
-  expect(JSON.stringify(save)).not.toContain("4321");
+  expect(JSON.stringify(save)).not.toMatch(/"4321"|pinHash|"salt"/);
   expect(save.parentPin).toBeUndefined();
   // nach dem Neuladen ist der PIN nötig
+  await settle(page);
   await page.reload();
   await expect(page.getByLabel("PIN")).toBeVisible();
   await page.getByLabel("PIN").fill("0000");
@@ -275,6 +281,7 @@ test("Elternbereich: PIN, Übungsauftrag, Export/Import", async ({ page }) => {
   // Import: Profil umbenennen und wieder einspielen
   save.profiles[0].name = "Importiert";
   await importSave(page, save);
+  await settle(page);
   await page.goto("./");
   await expect(page.locator("[data-profile='Importiert']")).toBeVisible();
 });
@@ -305,7 +312,7 @@ test("Lernstudio: Prompt, Prüfung, Ablehnung von Skripten, Freigabe", async ({ 
   await page.goto("./#/eltern/studio");
   await row.getByRole("button", { name: /Prüfen & freigeben/ }).click();
   for (const box of await page.locator(".dialog input[type=checkbox]").all()) await box.check();
-  await page.getByRole("button", { name: "Freigeben" }).click();
+  await page.getByRole("button", { name: "Freigeben", exact: true }).click();
   await expect(row.getByText("freigegeben")).toBeVisible();
   await page.goto("./#/home");
   await page.locator("[data-world='tierkinder']").click();
@@ -319,11 +326,13 @@ test("Offline nach dem ersten Laden", async ({ page, context }) => {
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
   });
+  await settle(page);
   await page.reload();
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
   });
   await context.setOffline(true);
+  await settle(page);
   await page.reload();
   await expect(page.getByTestId("continue")).toBeVisible();
   await page.locator("[data-world='deutschland']").click();

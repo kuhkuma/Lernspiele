@@ -184,6 +184,8 @@ def main():
     # ---- Karte 1: Deutschland mit Bundesländern ----
     p1 = Proj(5.3, 15.6, 47.0, 55.2, 600)
     box1 = (-30, -30, p1.w + 30, p1.h + 30)
+    # Umgebung breiter zeichnen, damit Querformat-Bildschirme keinen harten Kartenrand zeigen
+    bg1 = (-p1.w * 0.75, -p1.h * 0.35, p1.w * 1.75, p1.h * 1.25)
     st_regions = []
     for f in states:
         p = f["properties"]
@@ -192,16 +194,16 @@ def main():
         st_regions.append({"id": p["iso_3166_2"], "name": p["name"], "d": "".join(fmt(r, True) for r, _ in rings),
                            "labelPoint": label_point(outer), "area": round(sum(ring_area(r) for r in outer))})
     st_regions.sort(key=lambda r: r["id"])
-    _, ctx = build_country_regions(countries, p1, 0.5, box1, interactive=set())
+    _, ctx = build_country_regions(countries, p1, 0.5, bg1, interactive=set())
     ctx = [c for c in ctx if c["id"] != "DE"]
-    riv1, areas1 = physical(p1, box1, 0.4)
+    riv1, areas1 = physical(p1, bg1, 0.4)
     germany = {"id": "deutschland", "title": "Deutschland", "viewBox": f"0 0 {p1.w:.0f} {p1.h:.0f}", "projection": p1.info(),
                "regions": st_regions, "background": ctx, "lines": riv1, "areas": areas1,
                "seaLabels": [{"name": "Nordsee", "lat": 54.6, "lon": 6.6}, {"name": "Ostsee", "lat": 54.75, "lon": 13.9}]}
 
     # ---- Karte 2: Deutschland und Nachbarländer ----
     p2 = Proj(-5.0, 24.5, 42.4, 58.0, 760)
-    box2 = (-40, -40, p2.w + 40, p2.h + 40)
+    box2 = (-p2.w * 0.35, -p2.h * 0.25, p2.w * 1.35, p2.h * 1.25)
     interactive = {"DE", "DK", "PL", "CZ", "AT", "CH", "FR", "LU", "BE", "NL", "IT", "HU", "SK", "SE", "GB", "SI", "LI", "NO", "LT"}
     regs, bg = build_country_regions(countries, p2, 0.45, box2, interactive)
     regs.sort(key=lambda r: r["id"])

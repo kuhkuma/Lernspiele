@@ -65,3 +65,8 @@ export async function unlockAll(page: Page, moduleId: string, activityIds: strin
   for (const a of activityIds) p.progress[moduleId].activities[a] = { completedAt: Date.now(), plays: 1, bestStars: 2 };
   await importSave(page, save);
 }
+
+/** Wartet, bis der entprellte Speichervorgang in IndexedDB sicher abgeschlossen ist. */
+export async function settle(page: Page) {
+  await page.waitForTimeout(600);
+}

@@ -87,6 +87,7 @@ export function PuzzleGame(props: GameProps<PuzzleConfig>) {
     } else setMsg(`Hier passt ${e.name} noch nicht. Tipp: ${e.locationHint ?? "Schau auf die Nachbarn."}`);
   };
 
+  const lastDragEnd = useRef(0);
   const onPiecePointerDown = (ev: React.PointerEvent, id: string) => {
     dragStart.current = { id, x: ev.clientX, y: ev.clientY, active: false };
     const move = (e: PointerEvent) => {
@@ -104,6 +105,7 @@ export function PuzzleGame(props: GameProps<PuzzleConfig>) {
       dragStart.current = null;
       setGhost(null);
       if (!s?.active) return;
+      lastDragEnd.current = Date.now();
       const target = document.elementFromPoint(e.clientX, e.clientY);
       const slot = target?.closest("[data-slot]")?.getAttribute("data-slot") ?? null;
       const overMap = Boolean(target?.closest(".mapview"));
@@ -131,6 +133,7 @@ export function PuzzleGame(props: GameProps<PuzzleConfig>) {
       <p aria-live="polite" style={{ margin: 0, fontWeight: 700 }}>
         {msg}
       </p>
+      <div className="puzzle-board">
       <div className="puzzle-tray" role="list" aria-label="Puzzleteile">
         {remaining.map((e) => {
           const r = regionOf(e);
@@ -146,6 +149,7 @@ export function PuzzleGame(props: GameProps<PuzzleConfig>) {
               data-piece={e.id}
               onPointerDown={(ev) => onPiecePointerDown(ev, e.id)}
               onClick={() => {
+                if (Date.now() - lastDragEnd.current < 250) return;
                 sfx("tap");
                 setSelected(selected === e.id ? null : e.id);
                 setMsg(`${e.name} ausgewählt. Tippe jetzt auf den richtigen Platz.`);
@@ -169,7 +173,7 @@ export function PuzzleGame(props: GameProps<PuzzleConfig>) {
           const e = pieces.find((p) => p.map?.regionId === id);
           return e && placed.has(e.id) && settings.showMapLabels ? e.name : undefined;
         }}
-        height="min(64vh, 620px)"
+        height="var(--puzzle-map-h)"
       >
         {remaining.map((e) => {
           const r = regionOf(e);
@@ -178,7 +182,7 @@ export function PuzzleGame(props: GameProps<PuzzleConfig>) {
           const stroke = level === "anfaenger" ? "#8a7a5a" : level === "fortgeschritten" ? "#efe5cf" : "transparent";
           const place = () => {
             if (!selected) {
-              setMsg("Wähle zuerst unten ein Puzzleteil aus.");
+              setMsg("Wähle zuerst ein Puzzleteil aus.");
               return;
             }
             attempt(selected, r.id, null);
@@ -213,6 +217,7 @@ export function PuzzleGame(props: GameProps<PuzzleConfig>) {
           );
         })}
       </MapView>
+      </div>
       {ghost && ghostRegion && (
         (() => {
           const [x, y, w, h] = pathBBox(ghostRegion.d);

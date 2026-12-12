@@ -14,6 +14,8 @@ export interface DragState {
 export function useDrag(onDrop: (id: string, target: string | null, at: { x: number; y: number }) => void) {
   const [drag, setDrag] = useState<DragState | null>(null);
   const start = useRef<{ id: string; x: number; y: number; active: boolean } | null>(null);
+  /** Zeitpunkt des letzten echten Ziehens: der direkt folgende Klick wird ignoriert */
+  const lastDragEnd = useRef(0);
   const dropRef = useRef(onDrop);
   dropRef.current = onDrop;
 
@@ -33,6 +35,7 @@ export function useDrag(onDrop: (id: string, target: string | null, at: { x: num
         setDrag(null);
         return;
       }
+      lastDragEnd.current = Date.now();
       const el = document.elementFromPoint(e.clientX, e.clientY)?.closest("[data-drop]");
       setDrag(null);
       dropRef.current(s.id, el?.getAttribute("data-drop") ?? null, { x: e.clientX, y: e.clientY });
@@ -57,7 +60,7 @@ export function useDrag(onDrop: (id: string, target: string | null, at: { x: num
       },
     }),
     /** true, wenn gerade gezogen wurde (dann keinen Klick auswerten) */
-    wasDragging: () => Boolean(start.current?.active),
+    wasDragging: () => Boolean(start.current?.active) || Date.now() - lastDragEnd.current < 250,
   };
 }
 

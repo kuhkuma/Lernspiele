@@ -16,6 +16,17 @@ import { GAME_COMPONENTS, parseConfig } from "../../games/registry";
 import type { LearningModule } from "../../schemas/module";
 import { shouldSuggestBreak } from "../shared/learning";
 
+/** Konfiguration je Abenteuer nur einmal prüfen: ein stabiles Objekt verhindert, dass Spiele sich mitten in der Runde neu mischen. */
+const configCache = new WeakMap<object, ReturnType<typeof parseConfig>>();
+function cachedConfig(activity: { gameType: string; config: unknown }) {
+  let c = configCache.get(activity);
+  if (!c) {
+    c = parseConfig(activity.gameType, activity.config);
+    configCache.set(activity, c);
+  }
+  return c;
+}
+
 export function PlayActivity({ moduleId, activityId }: { moduleId: string; activityId: string }) {
   const profile = useActiveProfile();
   useStore((s) => s.importedModules);
@@ -48,7 +59,7 @@ export function PlayActivity({ moduleId, activityId }: { moduleId: string; activ
   const { chapter, activity } = found;
   const rt = getRuntime(m);
   const unlocked = chapterUnlocked(m, profile.progress[m.id], chapter);
-  const parsed = parseConfig(activity.gameType, activity.config);
+  const parsed = cachedConfig(activity);
   const Game = GAME_COMPONENTS[activity.gameType];
 
   const finish = (r: GameResult) => {
