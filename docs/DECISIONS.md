@@ -19,3 +19,14 @@
 | 15 | Spielkonfiguration je Abenteuer zwischengespeichert | Sonst wurden Zuordnen-/Memory-Runden nach jeder Antwort neu gemischt (behobener Fehler). |
 | 16 | Speichern gebündelt, wichtige Änderungen sofort | Schont das Gerät, verliert aber kein neues Profil, keinen PIN und keinen Import beim schnellen Neuladen. |
 | 17 | Name zentral in `src/platform/config.ts` | Umbenennung ohne Suche im Code. Keine persönlichen Namen im ausgelieferten Code oder in Beispieldaten. |
+| 18 | Technikbasis: React 19 + TypeScript strict + Vite + Zustand + Zod | Verbreitet, gut testbar, statisch auslieferbar; Zustand statt Redux wegen geringer Komplexität; Zod für alle externen Daten. |
+| 19 | Schriften lokal (`@fontsource-variable`) statt Google Fonts | Keine Drittanbieter-Anfragen (Datenschutz, CSP `'self'`), offline verfügbar. |
+| 20 | Content-Security-Policy als `<meta>` in `index.html` | Gilt auf jedem Host, auch ohne Server-Header. |
+| 21 | Service Worker nur im Produktions-Build | Dev-Server bleibt ohne Cache-Überraschungen. |
+| 22 | Kartendaten im JS-Bundle | Einfach und sofort offline; Nachteil Bundle-Größe (siehe KNOWN_ISSUES, ROADMAP). |
+| 23 | Tablet quer (1024×768) als Hauptgerät | Typisches Gerät für Kinder; alle E2E-Abläufe laufen dort, Responsiv-Tests zusätzlich auf drei weiteren Größen. |
+| 24 | Puzzle im Querformat: Teile als Spalte neben der Karte | Quelle und Ziel müssen beim Ziehen gleichzeitig sichtbar sein. |
+| 25 | Begleiter „Ole" (Igel-Schaffner) und warme Reisetagebuch-Gestaltung | Freundlich, ruhig, nicht überdreht; Details in DESIGN_GUIDELINES. |
+| 26 | `AGENTS.md` als einzige Quelle für Agentenregeln, `CLAUDE.md` verweist nur darauf | Abwechselnde Arbeit mit Claude Code und OpenAI Codex ohne doppelte oder widersprüchliche Anweisungen. |
+| 27 | Eingefrorene Spielstände je Version (`src/tests/fixtures/save-v*.json`) + `save-compat.test.ts` | Abwärtskompatibilität wird automatisch erzwungen, unabhängig davon, welcher Agent arbeitet. |
+| 28 | `npm run check` als gemeinsamer Prüfbefehl | Ein Befehl für alle Agenten; verhindert vergessene Teilprüfungen. |

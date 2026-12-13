@@ -1,0 +1,36 @@
+{
+  "format": "lerniversum-save",
+  "version": 2,
+  "savedAt": 1765600000000,
+  "activeProfileId": "fixture-v2",
+  "parentPin": null,
+  "importedModules": [],
+  "profiles": [
+    {
+      "id": "fixture-v2",
+      "name": "Beispielkind",
+      "avatar": "eule",
+      "grade": 4,
+      "ageGroup": "8-10",
+      "createdAt": 1765000000000,
+      "settings": { "speech": true, "speechRate": 0.95, "sfx": false, "music": false, "reducedMotion": true, "largeText": false, "accessibleColors": true, "difficulty": "auto", "showMapLabels": true, "dailyMinutes": 25 },
+      "progress": {
+        "deutschland": {
+          "objectives": {
+            "hauptstadt:DE-BY": { "seenAt": 1765000000000, "attempts": 5, "independent": 4, "assisted": 1, "wrong": 0, "box": 4, "due": 1766000000000, "lastAt": 1765500000000, "mechanics": ["choice", "match"], "lastMechanic": "match", "history": [1, 2, 2, 2, 2] },
+            "lage:DE-HB": { "seenAt": 1765000000000, "attempts": 1, "independent": 0, "assisted": 0, "wrong": 1, "box": 0, "due": 1765000600000, "mechanics": [], "history": [0] }
+          },
+          "activities": { "zugreise": { "completedAt": 1765500000000, "plays": 2, "bestStars": 3 } },
+          "journeys": { "zugreise": { "index": 3, "visited": ["DE-SH", "DE-HH", "DE-HB"] } },
+          "lastActivityId": "zugreise"
+        }
+      },
+      "rewards": { "stamps": ["deutschland/DE-SH", "deutschland/DE-HH", "deutschland/DE-HB"], "items": ["deutschland/kompass"], "badges": [], "certificates": [{ "moduleId": "deutschland", "at": 1765500000000 }] },
+      "hut": ["deutschland/kompass", null, null, null, null, null, null, null, null, null, null, null],
+      "sessions": [{ "date": "2026-12-12", "seconds": 900, "tasks": 20, "independent": 15, "missions": 1 }],
+      "confusions": [{ "moduleId": "deutschland", "objectiveId": "hauptstadt:DE-HE", "chosen": "Frankfurt am Main", "at": 1765400000000 }],
+      "customMissions": [{ "id": "m1", "moduleId": "deutschland", "title": "Übung: Landeshauptstädte", "objectiveIds": ["hauptstadt:DE-BY"], "minutes": 10, "createdAt": 1765300000000 }],
+      "unlockedModules": []
+    }
+  ]
+}

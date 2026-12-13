@@ -1,0 +1,19 @@
+{
+  "format": "lerniversum-save",
+  "version": 1,
+  "profiles": [
+    {
+      "id": "fixture-v1",
+      "name": "Altstand",
+      "avatar": "fuchs",
+      "grade": 3,
+      "progress": {
+        "deutschland": {
+          "objectives": { "hauptstadt:DE-BY": { "attempts": 2, "independent": 1, "assisted": 1, "wrong": 0, "box": 1, "due": 0, "mechanics": ["choice"], "history": [2, 1] } },
+          "activities": { "start-wissen": { "completedAt": 1700000000000, "plays": 1, "bestStars": 2 } }
+        }
+      },
+      "rewards": { "stempel": ["deutschland/DE-HH", "deutschland/DE-BY"], "items": ["deutschland/kompass"] }
+    }
+  ]
+}

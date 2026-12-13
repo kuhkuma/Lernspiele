@@ -1,5 +1,16 @@
 # Änderungen
 
+Neue Einträge kommen unter „Unveröffentlicht"; bei einer Veröffentlichung wird daraus eine Versionsnummer (auch in `package.json` und `src/platform/config.ts`).
+
+## Unveröffentlicht
+
+Keine Änderungen an Spielfunktionen.
+
+- Übergabe an mehrere KI-Agenten: `AGENTS.md` (verbindliche Regeln für Claude Code, OpenAI Codex u. a.), `CLAUDE.md` verweist darauf.
+- Neue Dokumente: `docs/DEVELOPMENT.md` (Build, Tests, Cloudflare), `docs/DESIGN_GUIDELINES.md`, `docs/SAVE_FORMAT.md`; Übergabeprotokoll in `docs/PROJECT_STATE.md`; feste IDs für Aufgaben (`R-…`) und bekannte Fehler (`K-…`).
+- Spielstand-Kompatibilitätstest mit eingefrorenen Spielständen je Version (`src/tests/save-compat.test.ts`, `src/tests/fixtures/`).
+- Neuer Befehl `npm run check` (Build + Unit-Tests + E2E-Tests).
+
 ## 1.0.0 – 12.12.2026
 
 Erste vollständige Version von LERNIVERSUM (Neustart; die frühere einfache Deutschland-App wurde ersetzt).

@@ -74,4 +74,4 @@ Warnungen (Import möglich): keine Quellenverweise bei Fakten, Fragen, die nicht
 
 ## Versionierung
 
-`schemaVersion` steigt bei inkompatiblen Änderungen; ältere Versionen werden dann beim Import migriert. Spielstände haben ein eigenes Format (`lerniversum-save`, `src/storage/saveFormat.ts`) mit Migration.
+`schemaVersion` steigt bei inkompatiblen Änderungen; ältere Versionen müssen dann beim Import migriert werden (Regel: AGENTS.md Abschnitt 6). Spielstände haben ein eigenes Format: `docs/SAVE_FORMAT.md`.
